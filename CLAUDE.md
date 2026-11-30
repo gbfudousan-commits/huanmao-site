@@ -1,8 +1,8 @@
 # Huan Mao International website — maintenance guide
 
-Staging site for Huan Mao International Company Limited (環貿國際有限公司), an OEM/ODM wood-panel
+Website for Huan Mao International Company Limited (環貿國際有限公司), an OEM/ODM wood-panel
 furniture factory in Hai Phong, Vietnam. Served by GitHub Pages from `main` (root).
-Final domain (not live yet): huanmao.co. Owner: Channing (prefers Traditional Chinese).
+Live at https://huanmao.co (public since 2026-11-30). Owner: Channing (prefers Traditional Chinese).
 
 ## How the site is built
 - Edit **only** `_src/template.html` (English master) and `_src/i18n.py` (en / zh-Hant / ja / vi table).
@@ -13,7 +13,7 @@ Final domain (not live yet): huanmao.co. Owner: Channing (prefers Traditional Ch
   with all three translations; remove rows whose English no longer exists.
 - Photos live in `img/` (1600 px wide JPEG, quality ~75). Never add photos showing customer brands,
   logos, cartons or product labels (Lakeshore, Branch, etc.).
-- `STAGING = True` in build.py adds noindex and blocks crawlers. Do not change it; the owner decides.
+- `STAGING = False` in build.py since 2026-11-30 (owner approved going public). True adds noindex and blocks crawlers; do not change it unless the owner asks.
 
 ## Facts that must not be changed or invented
 Established 2024 · ~100 employees · Taiwanese management · annual sales ~US$10M · ISO 9001 and
@@ -43,6 +43,6 @@ Red dashed `.note` boxes mark items waiting for the owner; leave them until he a
    equivalents; clear, quotable answer sentences AI can cite; an extra FAQ whose visible text matches its
    FAQPage JSON-LD exactly; more precise JSON-LD for existing facts. No keyword stuffing, hidden text, fake
    reviews, customer names or unstated claims. In the report, list SEO/GEO steps only the owner can do
-   (going live: domain + STAGING; Google Search Console / Bing Webmaster; Google Business Profile;
+   (Google Search Console / Bing Webmaster; Google Business Profile;
    LinkedIn or B2B directory pages to link via `sameAs`; updating the `llms.txt` text in build.py).
 4. Rebuild, re-check, append a dated entry to `CHANGELOG.md` (Traditional Chinese, 1–3 lines), commit, push to `main`.

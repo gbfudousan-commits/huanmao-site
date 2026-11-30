@@ -14,8 +14,8 @@ ROOT = os.path.dirname(SRC)
 sys.path.insert(0, SRC)
 from i18n import T, LANGS
 
-# Staging: keep True until the site moves to huanmao.co and the owner approves going public.
-STAGING = True
+# Staging: owner approved going public on huanmao.co (2026-11-30). Set True again only if the owner asks.
+STAGING = False
 DOMAIN = 'https://huanmao.co/'
 ORDER = [('en', 'EN'), ('zh', '中文'), ('ja', '日本語'), ('vi', 'Tiếng Việt')]
 NAV_LABEL = {'en': 'Language', 'zh': '語言', 'ja': '言語', 'vi': 'Ngôn ngữ'}
