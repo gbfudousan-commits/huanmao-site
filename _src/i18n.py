@@ -1,7 +1,7 @@
 # (en, zh-Hant, ja, vi) — exact source segments from template.html
 T = [
 # ---------- head ----------
-("<title>Huan Mao International | OEM/ODM Furniture Manufacturer in Vietnam</title>",
+("<title>Huan Mao International | OEM/ODM Furniture Manufacturer in Hai Phong, Vietnam</title>",
  "<title>環貿國際 Huan Mao International｜越南海防 OEM/ODM 板式家具製造</title>",
  "<title>環貿国際 Huan Mao International｜ベトナム・ハイフォンのOEM/ODM家具メーカー</title>",
  "<title>Huan Mao International – Nhà sản xuất nội thất OEM/ODM tại Hải Phòng</title>"),
@@ -18,7 +18,7 @@ T = [
 ('og:image:alt" content="CNC router head cutting a wood-based panel"', 'og:image:alt" content="CNC 雕銑機切割木質板材"', 'og:image:alt" content="木質パネルを切削するNCルーターのヘッド"', 'og:image:alt" content="Đầu máy CNC router đang cắt tấm ván gỗ"'),
 ('alt="Stacked corrugated shipping cartons"', 'alt="堆疊的瓦楞紙出貨箱"', 'alt="積み重ねた段ボール出荷箱"', 'alt="Các thùng carton vận chuyển xếp chồng"'),
 # Open Graph (link previews)
-("Huan Mao International | OEM/ODM Furniture Manufacturer in Vietnam",
+("Huan Mao International | OEM/ODM Furniture Manufacturer in Hai Phong, Vietnam",
  "環貿國際 Huan Mao International｜越南海防 OEM/ODM 板式家具製造",
  "環貿国際 Huan Mao International｜ベトナム・ハイフォンのOEM/ODM家具メーカー",
  "Huan Mao International – Nhà sản xuất nội thất OEM/ODM tại Hải Phòng"),
