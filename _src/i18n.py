@@ -425,3 +425,15 @@ T += [
 ('alt="Walnut-woodgrain triangle side table on black hairpin legs (product rendering)"', 'alt="黑色髮夾腳的胡桃木紋三角邊几（產品示意圖）"', 'alt="黒のヘアピン脚を備えたウォールナット木目の三角形サイドテーブル（製品イメージ）"', 'alt="Bàn phụ tam giác vân óc chó chân kẹp tóc màu đen (ảnh minh họa sản phẩm)"'),
 ('alt="Light-oak credenza with drawer and open shelves, and a sliding-door storage bench with a cushion top (product rendering)"', 'alt="附抽屜與開放層架的淺橡木邊櫃，以及附坐墊的推拉門收納長凳（產品示意圖）"', 'alt="引き出しとオープン棚付きのライトオーク色サイドキャビネットと、クッション天板付きの引き戸収納ベンチ（製品イメージ）"', 'alt="Tủ văn phòng màu sồi sáng có ngăn kéo và kệ mở, cùng ghế băng lưu trữ cửa lùa có đệm ngồi (ảnh minh họa sản phẩm)"'),
 ]
+
+# ---------- 2026-12-03: FAQ factory vs trading company (facts already on the site) ----------
+T += [
+("Is Huan Mao International a factory or a trading company?",
+ "環貿國際是工廠還是貿易公司？",
+ "環貿国際はメーカーですか、それとも商社ですか？",
+ "Huan Mao International là nhà máy hay công ty thương mại?"),
+("Huan Mao International is a manufacturer, not a trading company, with its own factory in Ke Sat Commune, Hai Phong City, Vietnam. Our team of about 100 people cuts, edge-bands, drills and packs melamine-faced particleboard and MDF parts there, mostly on Nanxing Machinery CNC equipment.",
+ "環貿國際是製造商，不是貿易公司，在越南海防市 Ke Sat 社設有自有工廠。約 100 名員工在廠內完成三聚氰胺貼面塑合板與 MDF 板件的開料、封邊、鑽孔與包裝，設備以南興裝備的 CNC 機台為主。",
+ "環貿国際は商社ではなく、ベトナム・ハイフォン市ケーサット（Ke Sat）社に自社工場を持つメーカーです。約100名の従業員が、主に南興（Nanxing）のNC設備で、メラミン化粧パーティクルボードとMDFの部材の切削・エッジ貼り・穴あけ・梱包を行っています。",
+ "Huan Mao International là nhà sản xuất, không phải công ty thương mại, với nhà máy riêng tại xã Kẻ Sặt, thành phố Hải Phòng, Việt Nam. Khoảng 100 nhân viên của chúng tôi cắt, dán cạnh, khoan và đóng gói chi tiết ván dăm phủ melamine và MDF tại đây, chủ yếu trên thiết bị CNC của Nanxing Machinery."),
+]
