@@ -151,12 +151,16 @@
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:110px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+/* wide screens (owner request 2026-12-04): wider container and slightly larger type so the page fills big monitors */
+html{font-size:100%}
+@media (min-width:1440px){html{font-size:106.25%}}
+@media (min-width:1800px){html{font-size:112.5%}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
-.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1680px;margin:0 auto;padding-left:max(clamp(16px,4vw,80px),env(safe-area-inset-left,0px));padding-right:max(clamp(16px,4vw,80px),env(safe-area-inset-right,0px))}
 h1,h2,h3{word-break:auto-phrase;font-family:var(--display);line-height:1.18;text-wrap:balance;margin:0;font-weight:700;letter-spacing:-.015em}
-h1{font-size:clamp(2.1rem,4.8vw,3.6rem);font-weight:800;line-height:1.1}
-h2{font-size:clamp(1.65rem,3vw,2.35rem)}
+h1{font-size:clamp(2.1rem,4.4vw,4.2rem);font-weight:800;line-height:1.1}
+h2{font-size:clamp(1.65rem,2.6vw,2.6rem)}
 h3{font-size:1.12rem}
 /* Plus Jakarta Sans sets . and , with wide side bearings; build.py wraps them in headings */
 .tp{margin-left:-.07em}
@@ -198,7 +202,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:co
 .cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 .langbar{border-bottom:1px solid var(--line);font:500 .78rem/1 var(--body)}.langbar nav{display:flex;justify-content:flex-end;gap:16px;padding-block:7px;flex-wrap:wrap}.langbar a{text-decoration:none;color:var(--muted)}.langbar a:hover{color:var(--ink)}.langbar a[aria-current]{color:var(--accent);font-weight:600}
 /* fact strip */ /* (build.py inserts the language-bar CSS before this marker) stat cards */
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:6px 0 4px;width:min(100%,880px)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:6px 0 4px;width:min(100%,60rem)}
 .facts div{padding:16px 10px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(6px)}
 .facts dd{margin:0;font:800 clamp(1.05rem,1.9vw,1.4rem)/1.15 var(--display);color:#fff;order:-1;white-space:nowrap}
 .facts dt{margin-top:6px;font:500 .72rem/1.2 var(--body);letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.78)}
@@ -209,7 +213,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:co
 /* sections */
 section{padding-block:88px}
 section.alt{background:var(--alt)}
-.sec-head{display:grid;gap:12px;margin:0 auto 44px;max-width:760px;text-align:center;justify-items:center}
+.sec-head{display:grid;gap:12px;margin:0 auto 44px;max-width:56rem;text-align:center;justify-items:center}
 .sec-head .lede{margin-inline:auto}
 @media (max-width:640px){section{padding-block:64px}.sec-head{margin-bottom:32px}}
 
@@ -303,7 +307,7 @@ section.alt{background:var(--alt)}
 @media (max-width:460px){.list li{grid-template-columns:1fr;gap:2px}}
 
 /* faq */
-.faq{display:grid;gap:12px;max-width:860px;margin:0 auto}
+.faq{display:grid;gap:12px;max-width:64rem;margin:0 auto}
 .faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 22px;box-shadow:var(--shadow)}
 .faq summary{cursor:pointer;font:600 1.04rem/1.4 var(--display);list-style:none;display:flex;justify-content:space-between;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
