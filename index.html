@@ -158,6 +158,8 @@ h1,h2,h3{word-break:auto-phrase;font-family:var(--display);line-height:1.18;text
 h1{font-size:clamp(2.1rem,4.8vw,3.6rem);font-weight:800;line-height:1.1}
 h2{font-size:clamp(1.65rem,3vw,2.35rem)}
 h3{font-size:1.12rem}
+/* Plus Jakarta Sans sets . and , with wide side bearings; build.py wraps them in headings */
+.tp{margin-left:-.07em}
 p{margin:0}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
@@ -196,12 +198,13 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:co
 .cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 .langbar{border-bottom:1px solid var(--line);font:500 .78rem/1 var(--body)}.langbar nav{display:flex;justify-content:flex-end;gap:16px;padding-block:7px;flex-wrap:wrap}.langbar a{text-decoration:none;color:var(--muted)}.langbar a:hover{color:var(--ink)}.langbar a[aria-current]{color:var(--accent);font-weight:600}
 /* fact strip */ /* (build.py inserts the language-bar CSS before this marker) stat cards */
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:6px 0 4px;width:min(100%,800px)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:6px 0 4px;width:min(100%,880px)}
 .facts div{padding:16px 10px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(6px)}
-.facts dd{margin:0;font:800 clamp(1.1rem,2.2vw,1.55rem)/1.15 var(--display);color:#fff;order:-1;white-space:nowrap}
+.facts dd{margin:0;font:800 clamp(1.05rem,1.9vw,1.4rem)/1.15 var(--display);color:#fff;order:-1;white-space:nowrap}
 .facts dt{margin-top:6px;font:500 .72rem/1.2 var(--body);letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.78)}
 .facts div{display:flex;flex-direction:column}
-@media (max-width:640px){.facts{grid-template-columns:1fr 1fr}.hero-in{min-height:0;padding-block:56px 48px}}
+@media (max-width:760px){.facts{grid-template-columns:1fr 1fr;max-width:480px}}
+@media (max-width:640px){.hero-in{min-height:0;padding-block:56px 48px}}
 
 /* sections */
 section{padding-block:88px}
@@ -365,7 +368,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     <img class="hero-bg" src="img/hero-cnc-router.jpg" width="1600" height="1200" fetchpriority="high" alt="CNC router head cutting a wood-based panel">
     <div class="wrap hero-in">
       <span class="eyebrow">OEM / ODM · Hai Phong, Vietnam</span>
-      <h1>Wood panel furniture, cut and finished in Vietnam for U.S. brands</h1>
+      <h1>Wood panel furniture<span class="tp">,</span> cut and finished in Vietnam for U<span class="tp">.</span>S<span class="tp">.</span> brands</h1>
       <p class="lede">Huan Mao International manufactures melamine particleboard and MDF furniture to your drawings: classroom cubbies and storage carts, office credenzas, consoles and shelving, packed flat with hardware for container shipping.</p>
       <dl class="facts">
       <div><dt>Established</dt><dd>2024</dd></div>
@@ -401,7 +404,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">Equipment</span>
-        <h2>CNC panel lines, mostly from Nanxing Machinery</h2>
+        <h2>CNC panel lines<span class="tp">,</span> mostly from Nanxing Machinery</h2>
         <p class="lede">Most of our production line runs on Nanxing Machinery CNC equipment, from sheet cutting to edge finishing. These are the machines on our floor in Hai Phong.</p>
       </div>
       <div class="equip">
@@ -471,7 +474,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
         <div class="also"><b>We also make</b><span>Classroom cubby units · mobile storage carts · lockable storage cabinets · coat lockers · book displays · open shelving · desks with hutches · standing-desk tops · custom panel parts to your drawing</span><a class="btn ghost" href="#contact" style="justify-self:start;margin-top:6px">Ask about your product</a></div>
       </div>
       <div class="sec-head sub-head">
-        <h3>Desks, tables and cabinets</h3>
+        <h3>Desks<span class="tp">,</span> tables and cabinets</h3>
         <p class="lede">Electric standing desks, whiteboard, collaborative and training desks, side tables and cabinets, built around our MDF and melamine panels. Images in this group are product renderings.</p>
       </div>
       <div class="prods desks">
@@ -491,10 +494,10 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">How we work</span>
-        <h2>Build to your drawings, or start from ours</h2>
+        <h2>Build to your drawings<span class="tp">,</span> or start from ours</h2>
       </div>
       <div class="modes">
-        <div class="mode"><span class="tag">OEM</span><h3>Your design, our production</h3><p>Send drawings, a BOM or a physical sample. We confirm materials and hardware points, produce a pre-production sample, then run the order to your spec and labelling.</p></div>
+        <div class="mode"><span class="tag">OEM</span><h3>Your design<span class="tp">,</span> our production</h3><p>Send drawings, a BOM or a physical sample. We confirm materials and hardware points, produce a pre-production sample, then run the order to your spec and labelling.</p></div>
         <div class="mode"><span class="tag">ODM</span><h3>Our design proposals</h3><p>Tell us the room, age group and price point. Our team prepares design options and drawings for you to choose from, then develops the chosen one into a production-ready product.</p></div>
       </div>
       <ol class="steps">
@@ -512,7 +515,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     <div class="wrap two">
       <div>
         <span class="eyebrow">Factory</span>
-        <h2>Northern Vietnam, close to the port of Hai Phong</h2>
+        <h2>Northern Vietnam<span class="tp">,</span> close to the port of Hai Phong</h2>
         <p class="lede">Our plant is in Ke Sat Commune, Hai Phong City. Hai Phong is northern Vietnam's main seaport, so finished containers reach the quay in hours, not days. The plant is run by a Taiwanese management team with long experience in export furniture.</p>
         <div class="gallery">
           <img class="g-main" src="img/factory-exterior.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Exterior of the Huan Mao International factory and loading bay in Hai Phong, Vietnam">
@@ -522,7 +525,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
       </div>
       <div>
         <span class="eyebrow">Quality &amp; compliance</span>
-        <h2>Made for the U.S. market</h2>
+        <h2>Made for the U<span class="tp">.</span>S<span class="tp">.</span> market</h2>
         <ul class="list">
           <li><span class="k">Panels</span><span>Melamine-faced particleboard and MDF</span></li>
           <li><span class="k">Formaldehyde</span><span>Board from suppliers certified to CARB Phase 2 / TSCA Title VI; supplier certificates available on request</span></li>

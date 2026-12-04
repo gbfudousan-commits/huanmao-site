@@ -147,6 +147,8 @@ h1,h2,h3{word-break:auto-phrase;font-family:var(--display);line-height:1.18;text
 h1{font-size:clamp(2.1rem,4.8vw,3.6rem);font-weight:800;line-height:1.1}
 h2{font-size:clamp(1.65rem,3vw,2.35rem)}
 h3{font-size:1.12rem}
+/* Plus Jakarta Sans sets . and , with wide side bearings; build.py wraps them in headings */
+.tp{margin-left:-.07em}
 p{margin:0}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
@@ -184,12 +186,13 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:co
 .hero .btn.ghost:hover{background:rgba(255,255,255,.1)}
 .cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 /* fact strip */ /* (build.py inserts the language-bar CSS before this marker) stat cards */
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:6px 0 4px;width:min(100%,800px)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:6px 0 4px;width:min(100%,880px)}
 .facts div{padding:16px 10px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(6px)}
-.facts dd{margin:0;font:800 clamp(1.1rem,2.2vw,1.55rem)/1.15 var(--display);color:#fff;order:-1;white-space:nowrap}
+.facts dd{margin:0;font:800 clamp(1.05rem,1.9vw,1.4rem)/1.15 var(--display);color:#fff;order:-1;white-space:nowrap}
 .facts dt{margin-top:6px;font:500 .72rem/1.2 var(--body);letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.78)}
 .facts div{display:flex;flex-direction:column}
-@media (max-width:640px){.facts{grid-template-columns:1fr 1fr}.hero-in{min-height:0;padding-block:56px 48px}}
+@media (max-width:760px){.facts{grid-template-columns:1fr 1fr;max-width:480px}}
+@media (max-width:640px){.hero-in{min-height:0;padding-block:56px 48px}}
 
 /* sections */
 section{padding-block:88px}

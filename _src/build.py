@@ -59,6 +59,9 @@ def page(lang):
            '.langbar a{text-decoration:none;color:var(--muted)}.langbar a:hover{color:var(--ink)}'
            '.langbar a[aria-current]{color:var(--accent);font-weight:600}\n')
     t = t.replace('/* fact strip */', css + '/* fact strip */', 1)
+    if lang != 'vi':  # vi headings use Be Vietnam Pro, which needs no punctuation tightening
+        tight = lambda h: re.sub(r'>([^<]*)', lambda x: '>' + re.sub(r'(?<=[A-Za-z])([.,])', r'<span class="tp">\1</span>', x.group(1)), h)
+        t = re.sub(r'<h([123])\b[^>]*>.*?</h\1>', lambda m: tight(m.group(0)), t, flags=re.S)
     for m in re.findall(r'src="(?:\.\./)?(img/[^"]+)"', t):
         if not os.path.exists(f'{ROOT}/{m}'):
             problems.append(f'{lang}: missing image {m}')
