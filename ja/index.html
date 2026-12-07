@@ -139,6 +139,7 @@
   --maple:#E9D6B2;
   --maple-edge:#C9AE80;
   --note:#B3261E;
+  --ok:#1E7A46;
   --shadow:0 1px 2px rgba(16,24,40,.04),0 10px 28px rgba(16,24,40,.07);
   --display:"Plus Jakarta Sans", Inter, "Segoe UI", system-ui, sans-serif;
   --body:Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
@@ -147,11 +148,11 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#13171C;--alt:#181D24;--surface:#1E242C;--ink:#E8EAE7;--muted:#9AA3AC;--line:#2C333C;
   --accent:#D9955A;--accent-dark:#C27E44;--accent-text:#D9955A;--accent-ink:#13171C;--accent-soft:#2E2721;
-  --maple:#3A3226;--maple-edge:#6B5940;--note:#F2857C;--shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark}}
+  --maple:#3A3226;--maple-edge:#6B5940;--note:#F2857C;--ok:#6FCF97;--shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#13171C;--alt:#181D24;--surface:#1E242C;--ink:#E8EAE7;--muted:#9AA3AC;--line:#2C333C;
   --accent:#D9955A;--accent-dark:#C27E44;--accent-text:#D9955A;--accent-ink:#13171C;--accent-soft:#2E2721;
-  --maple:#3A3226;--maple-edge:#6B5940;--note:#F2857C;--shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark}
+  --maple:#3A3226;--maple-edge:#6B5940;--note:#F2857C;--ok:#6FCF97;--shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:110px}
@@ -327,13 +328,18 @@ form{display:grid;gap:14px;background:var(--surface);border:1px solid var(--line
 form .btn{width:100%;padding-block:14px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .row > *{min-width:0}
-label{display:grid;gap:6px;font-size:.85rem;font-weight:500}
+label{display:grid;gap:6px;align-content:start;font-size:.85rem;font-weight:500}
 input,select,textarea{font:inherit;font-size:.95rem;padding:11px 13px;border:1px solid var(--line);border-radius:8px;background:var(--alt);color:var(--ink);width:100%}
 input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent)}
 textarea{min-height:120px;resize:vertical}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .formmsg{font-size:.88rem;color:var(--muted);text-align:center}
-[aria-invalid="true"]{border-color:var(--accent)}
+.formmsg.err{color:var(--note);font-weight:600}
+.formmsg.ok{color:var(--ok);font-weight:600}
+.ferr{color:var(--note);font-size:.82rem;font-weight:500}
+.ferr[hidden]{display:none}
+.req{color:var(--note)}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:var(--note);box-shadow:0 0 0 3px color-mix(in srgb,var(--note) 18%,transparent)}
 @media (max-width:860px){.contact{grid-template-columns:1fr}}
 @media (max-width:480px){.row{grid-template-columns:1fr}form{padding:20px}}
 
@@ -586,16 +592,16 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
       <form id="quote" novalidate>
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="row">
-          <label for="f-name">お名前<input id="f-name" name="name" autocomplete="name" required></label>
+          <label for="f-name"><span>お名前 <span class="req" aria-hidden="true">*</span></span><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="ferr" id="e-name" hidden>お名前を入力してください。</span></label>
           <label for="f-company">会社名<input id="f-company" name="company" autocomplete="organization"></label>
         </div>
         <div class="row">
-          <label for="f-email">メールアドレス<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+          <label for="f-email"><span>メールアドレス <span class="req" aria-hidden="true">*</span></span><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email"><span class="ferr" id="e-email" hidden data-empty="ご返信のため、メールアドレスを入力してください。" data-bad="メールアドレスの形式をご確認ください（例：name@company.com）。"></span></label>
           <label for="f-type">ご依頼の種類<select id="f-type" name="type"><option>OEM – 自社設計で製造したい</option><option>ODM – デザイン提案がほしい</option><option>未定</option></select></label>
         </div>
         <label for="f-msg">製品と数量<textarea id="f-msg" name="message" placeholder="例：教室用小分け収納棚 3品番、年間約2,000セット"></textarea></label>
         <button class="btn" type="submit">見積もり依頼</button>
-        <p class="formmsg" id="formmsg" aria-live="polite" data-sending="送信中です…" data-ok="お問い合わせありがとうございます。sales@huanmao.co に届きました。1営業日以内にご返信します。" data-missing="お名前と正しいメールアドレスを入力してください。" data-err="送信できませんでした。もう一度お試しいただくか、sales@huanmao.co へ直接メールしてください。">お問い合わせは sales@huanmao.co に直接届きます。</p>
+        <p class="formmsg" id="formmsg" aria-live="polite" data-sending="送信中です…" data-ok="お問い合わせありがとうございます。sales@huanmao.co に届きました。1営業日以内にご返信します。" data-missing="赤字で示した項目を入力してください。" data-err="送信できませんでした。もう一度お試しいただくか、sales@huanmao.co へ直接メールしてください。">お問い合わせは sales@huanmao.co に直接届きます。</p>
       </form>
     </div>
   </section>
@@ -612,27 +618,41 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
 (function(){var t=document.querySelector('.totop');if(t){var u=function(){t.classList.toggle('show',scrollY>700)};addEventListener('scroll',u,{passive:true});u();}})();
 (function(){
   var f=document.getElementById('quote'),m=document.getElementById('formmsg'),b=f.querySelector('button[type=submit]');
+  var idle=m.textContent,tried=false,eN=document.getElementById('e-name'),eE=document.getElementById('e-email');
+  function say(t,c){m.textContent=t;m.className='formmsg'+(c?' '+c:'');}
+  function check(){
+    var name=f.name.value.trim(),email=f.email.value.trim();
+    var badName=!name,badEmail=!email?'empty':(/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)?'':'bad');
+    f.name.setAttribute('aria-invalid',badName);eN.hidden=!badName;
+    f.email.setAttribute('aria-invalid',!!badEmail);eE.hidden=!badEmail;
+    if(badEmail)eE.textContent=eE.dataset[badEmail];
+    return {ok:!badName&&!badEmail,first:badName?f.name:f.email,name:name,email:email};
+  }
+  f.addEventListener('input',function(){
+    if(tried){var c=check();if(c.ok&&m.classList.contains('err'))say(idle);}
+    else if(m.classList.contains('ok'))say(idle);
+  });
   f.addEventListener('submit',function(e){
     e.preventDefault();
     if(f.botcheck.checked)return;
-    var name=f.name.value.trim(),email=f.email.value.trim();
-    var badName=!name,badEmail=!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email);
-    f.name.setAttribute('aria-invalid',badName);f.email.setAttribute('aria-invalid',badEmail);
-    if(badName||badEmail){m.textContent=m.dataset.missing;(badName?f.name:f.email).focus();return;}
-    var lang=document.documentElement.lang||'en';
+    tried=true;var c=check();
+    if(!c.ok){say(m.dataset.missing,'err');c.first.focus();return;}
+    var name=c.name,email=c.email,lang=document.documentElement.lang||'en';
     var data={access_key:'e6959387-b764-4eda-874d-8ff9f6c19b7f',
       subject:'Website quote request ['+lang+'] – '+(f.company.value.trim()||name),
       from_name:'Huan Mao website',replyto:email,
       name:name,company:f.company.value.trim(),email:email,
       project_type:f.type.value,message:f.message.value.trim(),page_language:lang};
-    b.disabled=true;m.textContent=m.dataset.sending;
-    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
-      .then(function(r){return r.json();})
-      .then(function(j){if(j.success){m.textContent=m.dataset.ok;f.reset();}else{m.textContent=m.dataset.err;}})
-      .catch(function(){m.textContent=m.dataset.err;})
-      .then(function(){b.disabled=false;});
+    var ctl=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort();},20000);
+    b.disabled=true;say(m.dataset.sending);
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data),signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.json().then(function(j){return r.ok&&j&&j.success;});})
+      .then(function(ok){if(ok){say(m.dataset.ok,'ok');f.reset();tried=false;}else{say(m.dataset.err,'err');}})
+      .catch(function(){say(m.dataset.err,'err');})
+      .then(function(){clearTimeout(tm);b.disabled=false;});
   });
 })();
+(function(){document.querySelectorAll('img').forEach(function(i){i.addEventListener('error',function(){if(i.dataset.retry)return;i.dataset.retry=1;var u=i.getAttribute('src');setTimeout(function(){i.src=u+(u.indexOf('?')<0?'?':'&')+'r='+Date.now();},800);});});})();
 </script>
 
 </body>

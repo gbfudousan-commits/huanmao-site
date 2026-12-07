@@ -204,9 +204,9 @@ T = [
  '<span class="k">地址</span><span>越南海防市<br>Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, Vietnam</span>',
  '<span class="k">住所</span><span>ベトナム・ハイフォン市<br>Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, Vietnam</span>',
  '<span class="k">Địa chỉ</span><span>Khu phố Quán Gỏi, Thôn Thượng Khương, Xã Kẻ Sặt, Thành phố Hải Phòng, Việt Nam</span>'),
-('>Name<input', '>姓名<input', '>お名前<input', '>Họ tên<input'),
+('><span>Name <span class="req"', '><span>姓名 <span class="req"', '><span>お名前 <span class="req"', '><span>Họ tên <span class="req"'),
 ('>Company<input', '>公司<input', '>会社名<input', '>Công ty<input'),
-('>Work email<input', '>公司信箱<input', '>メールアドレス<input', '>Email công việc<input'),
+('><span>Work email <span class="req"', '><span>公司信箱 <span class="req"', '><span>メールアドレス <span class="req"', '><span>Email công việc <span class="req"'),
 ('>Project type<select', '>合作類型<select', '>ご依頼の種類<select', '>Loại dự án<select'),
 ("<option>OEM – build to my design</option><option>ODM – show me your designs</option><option>Not sure yet</option>",
  "<option>OEM – 依我的設計生產</option><option>ODM – 請提供設計方案</option><option>尚未確定</option>",
@@ -359,7 +359,10 @@ T += [
 ("Your request goes straight to sales@huanmao.co.", "您的詢價會直接寄到 sales@huanmao.co。", "お問い合わせは sales@huanmao.co に直接届きます。", "Yêu cầu của bạn sẽ được gửi thẳng đến sales@huanmao.co."),
 ("Sending your request…", "正在送出…", "送信中です…", "Đang gửi yêu cầu…"),
 ("Thank you. Your request has reached sales@huanmao.co and we will reply within one business day.", "感謝您的詢價，資料已寄到 sales@huanmao.co，我們會在一個工作天內回覆。", "お問い合わせありがとうございます。sales@huanmao.co に届きました。1営業日以内にご返信します。", "Cảm ơn bạn. Yêu cầu đã được gửi đến sales@huanmao.co, chúng tôi sẽ phản hồi trong vòng một ngày làm việc."),
-("Please enter your name and a valid work email.", "請填寫姓名與正確的電子郵件。", "お名前と正しいメールアドレスを入力してください。", "Vui lòng nhập họ tên và email hợp lệ."),
+("Please fill in the fields marked in red.", "請填寫紅字標示的欄位。", "赤字で示した項目を入力してください。", "Vui lòng điền các ô được đánh dấu màu đỏ."),
+("Please enter your name.", "請填寫您的姓名。", "お名前を入力してください。", "Vui lòng nhập họ tên."),
+("Please enter your work email so we can reply.", "請填寫電子郵件，我們才能回覆您。", "ご返信のため、メールアドレスを入力してください。", "Vui lòng nhập email để chúng tôi có thể phản hồi."),
+("Please check the email address, for example name@company.com.", "電子郵件格式不正確，例如 name@company.com。", "メールアドレスの形式をご確認ください（例：name@company.com）。", "Vui lòng kiểm tra lại email, ví dụ name@company.com."),
 ("Sending failed. Please try again or email us at sales@huanmao.co.", "送出失敗，請再試一次，或直接寄信到 sales@huanmao.co。", "送信できませんでした。もう一度お試しいただくか、sales@huanmao.co へ直接メールしてください。", "Gửi không thành công. Vui lòng thử lại hoặc gửi email đến sales@huanmao.co."),
 ]
 
