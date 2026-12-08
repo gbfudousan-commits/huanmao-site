@@ -390,10 +390,10 @@ T += [
 # ---------- 2026-11-21: owner layout update ----------
 T += [
 ("Do you make ready-to-assemble (RTA) furniture?", "有生產組裝式（RTA）家具嗎？", "組立式（RTA）家具に対応していますか？", "Công ty có sản xuất đồ nội thất lắp ráp (RTA) không?"),
-("Yes. Our furniture is made as ready-to-assemble (RTA) flat-pack kits. Panels, hardware kit and assembly instructions are boxed per set with EPS protection, in the customer's cartons and labels, then palletised for container shipping from Hai Phong.",
- "有。我們的家具以組裝式（RTA）平板包裝套件生產。板件、五金包與組裝說明書按套裝箱，以保麗龍保護，使用客戶指定的紙箱與標籤，再打板以貨櫃從海防出口。",
- "はい。当社の家具は組立式（RTA）のフラットパックキットとして製造しています。部材・金具セット・組立説明書をセットごとに箱詰めして発泡スチロールで保護し、お客様指定の箱とラベルを使用したうえで、パレット積みにしてハイフォンからコンテナで出荷します。",
- "Có. Đồ nội thất của chúng tôi được sản xuất dưới dạng bộ lắp ráp (RTA) đóng gói phẳng. Ván, bộ phụ kiện và hướng dẫn lắp ráp được đóng thùng theo bộ, bảo vệ bằng xốp EPS, dùng thùng và nhãn theo khách hàng, rồi xếp pallet để xuất container từ Hải Phòng."),
+("Yes. Huan Mao International makes its furniture as ready-to-assemble (RTA) flat-pack kits at its factory in Hai Phong, Vietnam. Panels, hardware kit and assembly instructions are boxed per set with EPS protection, in the customer's cartons and labels, then palletised for container shipping from Hai Phong.",
+ "有。環貿國際在越南海防的工廠以組裝式（RTA）平板包裝套件生產家具。板件、五金包與組裝說明書按套裝箱，以保麗龍保護，使用客戶指定的紙箱與標籤，再打板以貨櫃從海防出口。",
+ "はい。環貿国際（Huan Mao International）はベトナム・ハイフォンの自社工場で、家具を組立式（RTA）のフラットパックキットとして製造しています。部材・金具セット・組立説明書をセットごとに箱詰めして発泡スチロールで保護し、お客様指定の箱とラベルを使用したうえで、パレット積みにしてハイフォンからコンテナで出荷します。",
+ "Có. Huan Mao International sản xuất đồ nội thất dưới dạng bộ lắp ráp (RTA) đóng gói phẳng tại nhà máy ở Hải Phòng, Việt Nam. Ván, bộ phụ kiện và hướng dẫn lắp ráp được đóng thùng theo bộ, bảo vệ bằng xốp EPS, dùng thùng và nhãn theo khách hàng, rồi xếp pallet để xuất container từ Hải Phòng."),
 ("Do you make classroom storage furniture?", "有生產教室收納家具嗎？", "教室用収納家具は製造していますか？", "Công ty có sản xuất tủ kệ lưu trữ cho lớp học không?"),
 ("Yes. Huan Mao International makes classroom and daycare storage furniture at its factory in Hai Phong, Vietnam, from melamine-faced particleboard and MDF: cubby units, mobile carts on casters, coat lockers, book displays and lockable storage cabinets, in maple, oak or solid-colour melamine, on fixed bases or locking casters.",
  "有。環貿國際在越南海防的工廠以三聚氰胺貼面塑合板與 MDF 生產教室與幼兒園收納家具：置物格櫃、附輪推車、衣帽櫃、書架與附鎖收納櫃，提供楓木、橡木木紋或素色三聚氰胺貼面，可做固定底座或附煞車腳輪。",
