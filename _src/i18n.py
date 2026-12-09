@@ -400,10 +400,10 @@ T += [
  "はい。環貿国際（Huan Mao International）は、ベトナム・ハイフォンの自社工場でメラミン化粧パーティクルボードとMDFにより、教室・保育園用の収納家具を製造しています。小分け収納棚、キャスター付きワゴン、コートロッカー、ブックディスプレイ、鍵付き収納キャビネットを、メープル・オーク木目または単色メラミンで、固定脚またはロック付きキャスター仕様にて製作します。",
  "Có. Huan Mao International sản xuất tủ kệ lưu trữ cho lớp học và mầm non bằng ván dăm phủ melamine và MDF tại nhà máy ở Hải Phòng, Việt Nam: kệ ô, xe đẩy có bánh xe, tủ để áo, kệ sách và tủ có khóa, với melamine vân phong, vân sồi hoặc màu trơn, chân cố định hoặc bánh xe có khóa."),
 ("Do you offer electric standing desks?", "有提供電動升降桌嗎？", "電動昇降デスクは取り扱っていますか？", "Công ty có cung cấp bàn nâng hạ điện không?"),
-("Yes. We supply dual-motor electric standing desks with anti-collision protection and MDF tops from 1200 × 600 to 1800 × 800 mm in woodgrain and solid colours, rated 100 to 140 kg depending on the model, as well as a standing desk with a built-in drawer and USB charging ports, and tilting whiteboard desks.",
- "有。我們提供雙馬達電動升降桌，具防碰撞保護，MDF 桌板尺寸從 1200 × 600 到 1800 × 800 mm，有木紋與素色，承重依型號為 100 至 140 kg；另有內建抽屜與 USB 充電孔的升降桌，以及可傾斜白板桌。",
- "はい。衝突防止機能付きのデュアルモーター電動昇降デスクを提供しています。MDF天板は1200 × 600～1800 × 800 mmで木目と単色があり、耐荷重はモデルにより100～140 kgです。引き出しとUSB充電ポートを内蔵した昇降デスクや、チルト式ホワイトボードデスクもあります。",
- "Có. Chúng tôi cung cấp bàn nâng hạ điện hai động cơ có chống va chạm, mặt bàn MDF từ 1200 × 600 đến 1800 × 800 mm, vân gỗ và màu trơn, tải trọng 100 đến 140 kg tùy mẫu, cùng bàn nâng hạ có ngăn kéo tích hợp và cổng sạc USB, và bàn bảng trắng nghiêng."),
+("Yes. Huan Mao International, a wood panel furniture manufacturer in Hai Phong, Vietnam, supplies dual-motor electric standing desks with anti-collision protection and MDF tops from 1200 × 600 to 1800 × 800 mm in woodgrain and solid colours, rated 100 to 140 kg depending on the model, as well as a standing desk with a built-in drawer and USB charging ports, and tilting whiteboard desks.",
+ "有。越南海防的板式家具製造商環貿國際提供雙馬達電動升降桌，具防碰撞保護，MDF 桌板尺寸從 1200 × 600 到 1800 × 800 mm，有木紋與素色，承重依型號為 100 至 140 kg；另有內建抽屜與 USB 充電孔的升降桌，以及可傾斜白板桌。",
+ "はい。ベトナム・ハイフォンの板材家具メーカーである環貿国際は、衝突防止機能付きのデュアルモーター電動昇降デスクを提供しています。MDF天板は1200 × 600～1800 × 800 mmで木目と単色があり、耐荷重はモデルにより100～140 kgです。引き出しとUSB充電ポートを内蔵した昇降デスクや、チルト式ホワイトボードデスクもあります。",
+ "Có. Huan Mao International, nhà sản xuất nội thất gỗ ván tại Hải Phòng, Việt Nam, cung cấp bàn nâng hạ điện hai động cơ có chống va chạm, mặt bàn MDF từ 1200 × 600 đến 1800 × 800 mm, vân gỗ và màu trơn, tải trọng 100 đến 140 kg tùy mẫu, cùng bàn nâng hạ có ngăn kéo tích hợp và cổng sạc USB, và bàn bảng trắng nghiêng."),
 ('aria-label="Back to top"', 'aria-label="回到頁首"', 'aria-label="ページの先頭へ"', 'aria-label="Lên đầu trang"'),
 ]
 
