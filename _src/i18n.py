@@ -280,10 +280,10 @@ T += [
 ("Roller glue spreader and 60-ton hydraulic cold press bond veneer, HPL or film to panels for custom surfaces.", "滾筒過膠機搭配 60 噸油壓冷壓機，可將木皮、美耐板或膜料壓貼於板材，做客製表面。", "ローラー糊付け機と60トン油圧コールドプレスで、突板・メラミン化粧板・フィルムを板材に貼り合わせ、特注の表面に仕上げます。", "Máy lăn keo và máy ép nguội thủy lực 60 tấn dán veneer, HPL hoặc phim lên ván để tạo bề mặt theo yêu cầu."),
 # FAQ
 ("What equipment does Huan Mao International use?", "環貿國際使用哪些生產設備？", "環貿国際はどのような設備を使っていますか？", "Huan Mao International sử dụng những thiết bị nào?"),
-("Most of our line is Nanxing Machinery CNC equipment: NPC330 computer panel saws with automatic loaders, CNC nesting centres with automatic loading and unloading, a CNC point-to-point machining centre and six-sided CNC drilling centres. Edges are finished on automatic and double-end edge banders and profile edge wrapping machines, and we also run a glue spreader with a 60-ton hydraulic cold press.",
- "生產線以南興裝備的 CNC 設備為主：附自動上料的 NPC330 電腦裁板鋸、自動上下料的 CNC 開料中心、CNC 點對點加工中心與六面數控鑽孔中心。封邊使用全自動封邊機、雙端封邊機與仿形包邊機，另有過膠機搭配 60 噸油壓冷壓機。",
- "生産ラインの中心は南興（Nanxing）のNC設備です。自動供給付きNPC330パネルソー、自動搬入出付きNCルーター、NCポイント・トゥ・ポイント加工機、六面NC穴あけ加工機を備えています。木口は自動エッジバンダー、両端エッジバンダー、倣いエッジ巻き機で仕上げ、糊付け機と60トン油圧コールドプレスも稼働しています。",
- "Phần lớn dây chuyền là thiết bị CNC của Nanxing Machinery: máy cưa panel NPC330 có cấp liệu tự động, máy CNC nesting tự động nạp xả liệu, trung tâm gia công CNC điểm-điểm và trung tâm khoan CNC sáu mặt. Cạnh được hoàn thiện trên máy dán cạnh tự động, máy dán cạnh hai đầu và máy bọc cạnh định hình; ngoài ra còn có máy lăn keo và máy ép nguội thủy lực 60 tấn."),
+("Huan Mao International's factory in Hai Phong, Vietnam runs mostly on Nanxing Machinery CNC equipment: NPC330 computer panel saws with automatic loaders, CNC nesting centres with automatic loading and unloading, a CNC point-to-point machining centre and six-sided CNC drilling centres. Edges are finished on automatic and double-end edge banders and profile edge wrapping machines, and we also run a glue spreader with a 60-ton hydraulic cold press.",
+ "環貿國際位於越南海防的工廠，生產線以南興裝備的 CNC 設備為主：附自動上料的 NPC330 電腦裁板鋸、自動上下料的 CNC 開料中心、CNC 點對點加工中心與六面數控鑽孔中心。封邊使用全自動封邊機、雙端封邊機與仿形包邊機，另有過膠機搭配 60 噸油壓冷壓機。",
+ "環貿国際（Huan Mao International）のベトナム・ハイフォン工場では、生産ラインの中心は南興（Nanxing）のNC設備です。自動供給付きNPC330パネルソー、自動搬入出付きNCルーター、NCポイント・トゥ・ポイント加工機、六面NC穴あけ加工機を備えています。木口は自動エッジバンダー、両端エッジバンダー、倣いエッジ巻き機で仕上げ、糊付け機と60トン油圧コールドプレスも稼働しています。",
+ "Nhà máy của Huan Mao International tại Hải Phòng, Việt Nam sử dụng chủ yếu thiết bị CNC của Nanxing Machinery: máy cưa panel NPC330 có cấp liệu tự động, máy CNC nesting tự động nạp xả liệu, trung tâm gia công CNC điểm-điểm và trung tâm khoan CNC sáu mặt. Cạnh được hoàn thiện trên máy dán cạnh tự động, máy dán cạnh hai đầu và máy bọc cạnh định hình; ngoài ra còn có máy lăn keo và máy ép nguội thủy lực 60 tấn."),
 ]
 
 # ---------- 2026-10-24 (2): owner answers ----------
