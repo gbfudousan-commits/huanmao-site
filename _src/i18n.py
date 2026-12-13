@@ -344,10 +344,10 @@ T += [
  "板材符合美國甲醛法規嗎？",
  "板材は米国のホルムアルデヒド規制に適合していますか？",
  "Ván có đáp ứng quy định về formaldehyde của Mỹ không?"),
-("Yes. We use board from suppliers certified to CARB Phase 2 / TSCA Title VI. The formaldehyde certificates are issued to our board suppliers, and we can provide copies on request.",
- "符合。我們使用通過 CARB Phase 2 / TSCA Title VI 認證之供應商的板材；甲醛證書由板材供應商出具，可依需求提供副本。",
- "はい。CARB Phase 2 / TSCA Title VI 認証を受けたサプライヤーの板材を使用しています。ホルムアルデヒドの証明書は板材サプライヤーに発行されたもので、ご要望に応じて写しを提出できます。",
- "Có. Chúng tôi sử dụng ván từ các nhà cung cấp đạt chứng nhận CARB Phase 2 / TSCA Title VI. Chứng chỉ formaldehyde được cấp cho nhà cung cấp ván; chúng tôi có thể gửi bản sao theo yêu cầu."),
+("Yes. Huan Mao International, a wood panel furniture manufacturer in Hai Phong, Vietnam, uses board from suppliers certified to CARB Phase 2 / TSCA Title VI. The formaldehyde certificates are issued to our board suppliers, and we can provide copies on request.",
+ "符合。環貿國際是位於越南海防的板式家具製造商，使用通過 CARB Phase 2 / TSCA Title VI 認證之供應商的板材；甲醛證書由板材供應商出具，可依需求提供副本。",
+ "はい。ベトナム・ハイフォンの板材家具メーカーである環貿国際（Huan Mao International）は、CARB Phase 2 / TSCA Title VI 認証を受けたサプライヤーの板材を使用しています。ホルムアルデヒドの証明書は板材サプライヤーに発行されたもので、ご要望に応じて写しを提出できます。",
+ "Có. Huan Mao International, nhà sản xuất nội thất gỗ ván tại Hải Phòng, Việt Nam, sử dụng ván từ các nhà cung cấp đạt chứng nhận CARB Phase 2 / TSCA Title VI. Chứng chỉ formaldehyde được cấp cho nhà cung cấp ván; chúng tôi có thể gửi bản sao theo yêu cầu."),
 ]
 
 # ---------- 2026-10-25: owner approved adding unused photos to the factory gallery ----------
