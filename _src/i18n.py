@@ -193,7 +193,7 @@ T = [
 ('<span class="k">Management systems</span><span>ISO 9001 quality management<br>ISO 14001 environmental management</span>', '<span class="k">管理系統</span><span>ISO 9001 品質管理<br>ISO 14001 環境管理</span>', '<span class="k">マネジメントシステム</span><span>ISO 9001 品質マネジメント<br>ISO 14001 環境マネジメント</span>', '<span class="k">Hệ thống quản lý</span><span>ISO 9001 quản lý chất lượng<br>ISO 14001 quản lý môi trường</span>'),
 ('<span class="k">FSC</span><span>FSC-certified board available on request, sourced from FSC-certified suppliers</span>', '<span class="k">FSC</span><span>可依需求提供 FSC 認證板材，由 FSC 認證供應商供應</span>', '<span class="k">FSC</span><span>ご要望に応じ、FSC認証サプライヤーからFSC認証材を調達可能</span>', '<span class="k">FSC</span><span>Cung cấp ván chứng nhận FSC theo yêu cầu, từ nhà cung cấp có chứng nhận FSC</span>'),
 # ---------- FAQ head ----------
-('<span class="eyebrow">FAQ</span><h2>Questions buyers ask us</h2>', '<span class="eyebrow">常見問題</span><h2>採購常問的問題</h2>', '<span class="eyebrow">よくある質問</span><h2>バイヤーからよくいただく質問</h2>', '<span class="eyebrow">Hỏi đáp</span><h2>Câu hỏi thường gặp từ khách hàng</h2>'),
+('<span class="eyebrow">FAQ</span><h2>Questions buyers ask about our furniture factory in Hai Phong, Vietnam</h2>', '<span class="eyebrow">常見問題</span><h2>關於我們越南海防家具工廠，採購常問的問題</h2>', '<span class="eyebrow">よくある質問</span><h2>ベトナム・ハイフォンの自社家具工場について、バイヤーからよくいただく質問</h2>', '<span class="eyebrow">Hỏi đáp</span><h2>Câu hỏi khách hàng thường gặp về nhà máy nội thất của chúng tôi tại Hải Phòng, Việt Nam</h2>'),
 # ---------- contact ----------
 ('<span class="eyebrow">Contact</span>', '<span class="eyebrow">聯絡我們</span>', '<span class="eyebrow">お問い合わせ</span>', '<span class="eyebrow">Liên hệ</span>'),
 ("Send us your drawings", "寄給我們您的圖面", "図面をお送りください", "Gửi bản vẽ cho chúng tôi"),
