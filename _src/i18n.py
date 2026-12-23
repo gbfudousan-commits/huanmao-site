@@ -141,7 +141,7 @@ T = [
 ("<span>Dimensions in mm</span>", "<span>單位：mm</span>", "<span>単位：mm</span>", "<span>Đơn vị: mm</span>"),
 # ---------- products ----------
 ("Product range", "產品系列", "製品ラインナップ", "Dòng sản phẩm"),
-("Storage furniture and desks for classrooms and offices", "教室與辦公收納家具及桌類", "教室・オフィス向け収納家具とデスク", "Nội thất lưu trữ và bàn cho lớp học và văn phòng"),
+("Classroom and office storage furniture and desks made in Vietnam", "越南製造的教室與辦公收納家具及桌類", "ベトナム製の教室・オフィス向け収納家具とデスク", "Nội thất lưu trữ và bàn cho lớp học và văn phòng sản xuất tại Việt Nam"),
 ("Built in maple, oak and solid-colour melamine, on fixed bases or locking casters. All three photographed products below were made in our factory.",
  "提供楓木、橡木木紋與素色三聚氰胺貼面，可做固定底座或附煞車腳輪。以下三款實拍產品皆由本廠生產。",
  "メープル、オーク木目、単色メラミンに対応し、固定脚またはロック付きキャスター仕様で製作します。以下の写真の3製品は、すべて当社工場で製造したものです。",
