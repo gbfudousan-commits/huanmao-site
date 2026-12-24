@@ -159,7 +159,7 @@ T = [
 ("Ask about your product", "詢問您的產品", "製品について問い合わせる", "Hỏi về sản phẩm của bạn"),
 # ---------- OEM/ODM ----------
 ("How we work", "合作方式", "ご依頼の流れ", "Cách chúng tôi làm việc"),
-("Build to your drawings, or start from ours", "依您的圖面生產，或從我們的設計開始", "お客様の図面で製造、または当社デザインから", "Sản xuất theo bản vẽ của bạn, hoặc từ thiết kế của chúng tôi"),
+("OEM and ODM furniture: build to your drawings, or start from ours", "OEM 與 ODM 家具：依您的圖面生產，或從我們的設計開始", "OEM・ODM家具：お客様の図面で製造、または当社デザインから", "Nội thất OEM và ODM: sản xuất theo bản vẽ của bạn, hoặc từ thiết kế của chúng tôi"),
 ("<h3>Your design, our production</h3><p>Send drawings, a BOM or a physical sample. We confirm materials and hardware points, produce a pre-production sample, then run the order to your spec and labelling.</p>",
  "<h3>您的設計，我們生產</h3><p>提供圖面、BOM 或實體樣品，我們確認材料與五金孔位，製作產前樣品，再依您的規格與標籤量產。</p>",
  "<h3>お客様の設計を当社で生産</h3><p>図面、BOM、または現物サンプルをお送りください。材料と金具位置を確認して量産前サンプルを製作し、仕様とラベルどおりに生産します。</p>",
