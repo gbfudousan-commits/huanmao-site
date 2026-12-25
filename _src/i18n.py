@@ -93,7 +93,7 @@ T = [
 ("Supplying U.S. brands", "合作美國品牌", "主な取引先（米国）", "Đối tác thương hiệu Mỹ"),
 # ---------- capabilities ----------
 ("What we do", "我們做什麼", "事業内容", "Chúng tôi làm gì"),
-("Panel processing from raw board to packed carton", "從原板到裝箱，一條龍板材加工", "原板から梱包まで、一貫した板材加工", "Gia công ván từ tấm nguyên liệu đến thùng hàng"),
+("RTA furniture panel processing, from raw board to packed carton", "組裝式（RTA）家具板材加工：從原板到裝箱一條龍", "組立式（RTA）家具の板材加工：原板から梱包まで一貫対応", "Gia công ván đồ nội thất lắp ráp (RTA), từ tấm nguyên liệu đến thùng hàng"),
 ("We turn particleboard and MDF into finished cabinets, desks and storage. Every step below runs in our Hai Phong factory, so tolerances and finish stay under one roof.",
  "我們把塑合板與 MDF 製成櫃子、桌子與收納家具。以下每道工序都在海防工廠內完成，尺寸精度與品質全程自主掌控。",
  "パーティクルボードとMDFを、キャビネット、デスク、収納家具に仕上げます。以下の全工程をハイフォン工場内で行うため、寸法精度と仕上がりを自社で管理できます。",
