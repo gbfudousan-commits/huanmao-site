@@ -18,6 +18,12 @@ Live at https://huanmao.co (public since 2026-11-30). Owner: Channing (prefers T
   logos, cartons or product labels (Lakeshore, Branch, etc.).
 - `STAGING = False` in build.py since 2026-11-30 (owner approved going public). True adds noindex and blocks crawlers; do not change it unless the owner asks.
 
+## Layout rules (owner, 2026-12-26: the site must not look cluttered)
+- Home order: products, capabilities, equipment, materials, OEM/ODM, factory, FAQ, contact. The header menu follows it, and
+  section backgrounds alternate white / `alt`; keep both when adding or moving a section.
+- Equipment is 3 per row: six machines with a photo, then the three without. Every product card has the same two buttons.
+- On phones, step and machine cards show the photo on the left; the products page shows two products per row.
+
 ## Facts that must not be changed or invented
 Established 2024 · ~100 employees · Taiwanese management · annual sales ~US$10M · ISO 9001 and
 ISO 14001 · FSC board only via FSC-certified suppliers (no own FSC CoC) · formaldehyde certificates come from board suppliers, not our own · MOQ and lead time depend on the product · customer names are confidential

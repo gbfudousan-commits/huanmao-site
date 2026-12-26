@@ -229,36 +229,38 @@ section.alt{background:var(--alt)}
 .cap{padding:14px 14px 20px;display:grid;gap:10px;align-content:start;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
 .cap .k{font:600 .72rem/1 var(--body);letter-spacing:.08em;color:var(--accent-text)}
 .cap p{color:var(--muted);font-size:.92rem}
-.cap .spec{font:400 .74rem/1.5 var(--mono);color:var(--ink);border-top:1px dashed var(--line);padding-top:10px}
+.cap .spec{font:500 .82rem/1.55 var(--body);color:var(--ink);border-top:1px solid var(--line);padding-top:10px}
 .cap img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:6px}
 .cap img.render{object-fit:contain;background:#fff}
 @media (max-width:1080px){.caps{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:720px){.caps{grid-template-columns:1fr 1fr}}
-@media (max-width:480px){.caps{grid-template-columns:1fr}}
+@media (min-width:721px) and (max-width:1080px){.cap{grid-column:span 2}.caps{grid-template-columns:repeat(6,minmax(0,1fr))}.cap:nth-child(n+4){grid-column:span 3}}
+/* phones: photo on the left, text on the right, so the five steps stay short */
+@media (max-width:720px){.caps{grid-template-columns:1fr;gap:12px}.cap{grid-template-columns:34% minmax(0,1fr);column-gap:14px;row-gap:6px;padding:14px;grid-template-rows:auto auto auto 1fr}.cap img{grid-row:1/span 4;aspect-ratio:1;margin:0}.cap>:not(img){grid-column:2}.cap .spec{padding-top:8px}}
 
-/* photos of the panel line */
-.line-pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:18px}
-.line-pics img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
-@media (max-width:720px){.line-pics{grid-template-columns:1fr 1fr;gap:12px}.line-pics img:first-child{grid-column:1/-1}}
+/* wide photo of the panel line */
+.line-pic{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:50% 40%;border-radius:14px;margin-bottom:20px}
+@media (max-width:720px){.line-pic{aspect-ratio:16/9;margin-bottom:12px}}
 
 /* equipment */
-.equip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.equip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .eq{margin:0;display:grid;gap:10px;align-content:start;min-width:0;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow)}
 .eq img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#fff;border-radius:10px}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .eq img,:root:not([data-theme="light"]) .cap img.render{filter:brightness(.88)}}
 :root[data-theme="dark"] .eq img,:root[data-theme="dark"] .cap img.render{filter:brightness(.88)}
 .eq-credit{margin-top:22px;color:var(--muted);font-size:.8rem;text-align:center}
-.eq figcaption{display:grid;gap:5px}
+.eq figcaption{display:grid;gap:5px;min-width:0;grid-template-columns:minmax(0,1fr);align-content:start;overflow-wrap:anywhere}
 .eq .k{justify-self:start;font:600 .68rem/1 var(--body);letter-spacing:.1em;color:var(--accent-text);background:var(--accent-soft);padding:5px 8px;border-radius:6px}
-.eq .model{font:400 .76rem/1.4 var(--mono);color:var(--ink)}
+.eq .model{font:500 .84rem/1.45 var(--body);color:var(--ink)}
 .eq p{color:var(--muted);font-size:.9rem}
-@media (max-width:980px){.equip{grid-template-columns:1fr 1fr}}
-@media (max-width:480px){.equip{grid-template-columns:1fr}}
+@media (max-width:980px){.equip{grid-template-columns:1fr 1fr}.eq:last-child{grid-column:1/-1}}
+@media (max-width:720px){.equip{grid-template-columns:1fr;gap:12px}.eq{padding:14px}.eq:has(img){grid-template-columns:34% minmax(0,1fr);gap:14px}.eq img{aspect-ratio:1}}
 
 /* materials + cut plan */
 .mat{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
 .mat > *{min-width:0}
 .mat-copy{display:grid;gap:16px}
+.mat .list{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 20px;box-shadow:var(--shadow)}
+.mat .list li:last-child{border-bottom:0}
 @media (max-width:900px){.mat{grid-template-columns:1fr}}
 .sheet{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
 .sheet-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:400 .72rem/1.4 var(--mono);color:var(--muted);margin-bottom:12px}
@@ -291,6 +293,7 @@ section.alt{background:var(--alt)}
 .mnav nav .secs{margin-top:20px;grid-template-columns:1fr 1fr;column-gap:20px}
 @media (max-width:1020px){.mnav{display:block}.nav{gap:10px}}
 @media (max-width:400px){.nav .btn{white-space:nowrap;padding:12px 14px;font-size:.88rem}}
+@media (max-width:375px){.nav .btn{padding:12px 10px;font-size:.84rem}}
 @media (max-width:350px){.brand small{display:none}.brand b{font-size:.9rem}.nav .btn{padding:12px 10px;font-size:.8rem}}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .tile{display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);text-decoration:none}
@@ -304,7 +307,7 @@ section.alt{background:var(--alt)}
 .cat-head{padding-block:48px 28px}
 .cat-head .wrap{display:grid;gap:12px}
 .cat-head h1{font-size:clamp(1.8rem,3vw,2.8rem)}
-.cat-main{display:grid;grid-template-columns:17.5rem minmax(0,1fr);gap:40px;align-items:start;padding-bottom:88px}
+.cat-main{display:grid;grid-template-columns:15.5rem minmax(0,1fr);gap:36px;align-items:start;padding-bottom:88px}
 .side{position:sticky;top:120px;display:grid;gap:14px;max-height:calc(100vh - 140px);overflow:auto;padding:2px}
 .side ul{list-style:none;margin:0;padding:0}
 .side a{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:8px;text-decoration:none;font-size:.94rem;font-weight:500;line-height:1.35}
@@ -319,7 +322,7 @@ section.alt{background:var(--alt)}
 .pcat{padding-block:0 56px;scroll-margin-top:6px}
 .pcat h2{font-size:clamp(1.35rem,2vw,1.8rem)}
 .pcat .lede{font-size:1rem;margin:6px 0 20px}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18.5rem),1fr));gap:22px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16.5rem),1fr));gap:20px}
 .pcard{display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
 .pcard.hit{outline:2px solid var(--accent);outline-offset:3px}
 .pcard img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--alt)}
@@ -331,7 +334,9 @@ section.alt{background:var(--alt)}
 .swatch{width:28px;height:28px;padding:0;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--muted);background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);cursor:pointer}
 .swatch[aria-pressed="true"]{box-shadow:0 0 0 2px var(--accent)}
 .pact{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
-.btn.sm{padding:9px 15px;font-size:.88rem}
+.btn.sm{padding:9px 12px;font-size:.88rem}
+.pact .btn{flex:1 1 auto}
+.vside .pact .btn{flex:0 1 auto;padding-inline:20px}
 .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .chips li{font-size:.86rem;padding:5px 10px;border-radius:6px;background:var(--alt)}
 .viewer{width:min(1080px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:14px;background:var(--surface);color:var(--ink);overflow:auto}
@@ -348,7 +353,10 @@ section.alt{background:var(--alt)}
 .vclose{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer}
 @media (max-width:980px){.cat-main{grid-template-columns:minmax(0,1fr);gap:20px}.side{position:static;max-height:none;overflow:visible}.js .side>nav{display:none}.pickers{display:grid;grid-template-columns:1fr 1fr}}
 @media (min-width:981px){.pickers{display:grid}.pickers .pick{display:none}}
-@media (max-width:560px){.pickers{grid-template-columns:1fr}}
+@media (max-width:560px){.pickers{grid-template-columns:1fr}
+/* phones: two products per row; the description is in the photo view */
+.pgrid{grid-template-columns:1fr 1fr;gap:12px}.pcard.custom{grid-column:1/-1}.pcard:not(.custom) .pbody{padding:12px;gap:6px}.pcard:not(.custom) .pbody p,.pcard .more{display:none}.pcard h3{font-size:.98rem;line-height:1.35}.pcard .swatch{width:24px;height:24px}.pcard .sws{gap:5px}}
+@media (min-width:700px){.pcard.custom{grid-column:1/-1;flex-direction:row}.pcard.custom img{width:42%;aspect-ratio:16/9}.pcard.custom .pbody{justify-content:center;gap:16px;padding:24px 28px}.pcard.custom .pact{margin-top:0}.pcard.custom .btn{flex:0 1 auto;padding-inline:20px}}
 @media (max-width:760px){.vin{grid-template-columns:minmax(0,1fr)}.thumbs{grid-template-columns:repeat(6,1fr)}}
 
 /* OEM / ODM */
@@ -382,6 +390,7 @@ section.alt{background:var(--alt)}
 
 /* faq */
 .faq{display:grid;gap:12px;max-width:64rem;margin:0 auto}
+@media (min-width:900px){.faq{grid-template-columns:1fr 1fr;align-items:start;max-width:84rem}}
 .faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 22px;box-shadow:var(--shadow)}
 .faq summary{cursor:pointer;font:600 1.04rem/1.4 var(--display);list-style:none;display:flex;justify-content:space-between;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
@@ -435,9 +444,9 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
       <span><b>HUAN MAO</b><small>INTERNATIONAL</small></span>
     </a>
     <nav aria-label="Page sections"><ul>
+      <li class="has-menu"><a href="products/">Products</a><ul class="drop"><li><a href="products/#all">All products</a></li><li><a href="products/#filing-cabinets">Tall filing cabinets</a></li><li><a href="products/#side-cabinets">Side cabinets &amp; side tables</a></li><li><a href="products/#credenzas">Credenzas &amp; sliding-door cabinets</a></li><li><a href="products/#standing-desks">Electric standing desks</a></li><li><a href="products/#training-desks">Whiteboard &amp; training desks</a></li><li><a href="products/#classroom-storage">Classroom storage &amp; custom parts</a></li></ul></li>
       <li><a href="#capabilities">Capabilities</a></li>
       <li><a href="#equipment">Equipment</a></li>
-      <li class="has-menu"><a href="products/">Products</a><ul class="drop"><li><a href="products/#all">All products</a></li><li><a href="products/#filing-cabinets">Tall filing cabinets</a></li><li><a href="products/#side-cabinets">Side cabinets &amp; side tables</a></li><li><a href="products/#credenzas">Credenzas &amp; sliding-door cabinets</a></li><li><a href="products/#standing-desks">Electric standing desks</a></li><li><a href="products/#training-desks">Whiteboard &amp; training desks</a></li><li><a href="products/#classroom-storage">Classroom storage &amp; custom parts</a></li></ul></li>
       <li><a href="#oem-odm">OEM &amp; ODM</a></li>
       <li><a href="#factory">Factory</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -470,34 +479,49 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     </dl>
       <div class="cta">
           <a class="btn" href="#contact">Send drawings for a quote</a>
-          <a class="btn ghost" href="#capabilities">See capabilities</a>
+          <a class="btn ghost" href="products/">View all products</a>
         </div>
     </div>
   </div>
 
-  <section id="capabilities">
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Product range</span>
+        <h2>Classroom and office storage furniture and desks made in Vietnam</h2>
+        <p class="lede">Choose a category to see the products.</p>
+      </div>
+      <div class="tiles">
+        <a class="tile" href="products/#filing-cabinets"><img src="img/p/filing-cabinet-drawers-walnut-white-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Tall filing cabinets</b><span>Tall office cabinets that combine closed storage with open display shelves.</span></span></a>
+        <a class="tile" href="products/#side-cabinets"><img src="img/p/side-cabinet-low-sage-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Side cabinets &amp; side tables</b><span>Compact cabinets and tables for beside a desk, sofa or bed.</span></span></a>
+        <a class="tile" href="products/#credenzas"><img src="img/credenza.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Credenzas &amp; sliding-door cabinets</b><span>Low storage with doors, drawers or sliding fronts for offices and meeting rooms.</span></span></a>
+        <a class="tile" href="products/#standing-desks"><img src="img/standing-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Electric standing desks</b><span>Dual-motor height-adjustable desks with MDF tops.</span></span></a>
+        <a class="tile" href="products/#training-desks"><img src="img/collaborative-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Whiteboard &amp; training desks</b><span>Mobile, tilting and modular desks for classrooms and team rooms.</span></span></a>
+        <a class="tile" href="products/#classroom-storage"><img src="img/panel-board-loader.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Classroom storage &amp; custom parts</b><span>Cubby units, carts, lockers and book displays, built to your drawings.</span></span></a>
+      </div>
+      <p class="tiles-all"><a class="btn" href="products/">View all products</a></p>
+    </div>
+  </section>
+
+  <section id="capabilities" class="alt">
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">What we do</span>
         <h2>RTA furniture panel processing<span class="tp">,</span> from raw board to packed carton</h2>
         <p class="lede">We turn particleboard and MDF into finished cabinets, desks and storage. Every step below runs in our Hai Phong factory, so tolerances and finish stay under one roof.</p>
       </div>
-      <div class="line-pics">
-        <img src="img/panel-processing-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Panel processing line with roller conveyors, edge banders and CNC drilling machines">
-        <img src="img/panel-board-loader.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Stacked particleboard sheets on the automatic loader of a panel saw">
-        <img src="img/panel-edge-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Panel entering a Nanxing NB6S2II double-end edge banding machine">
-      </div>
+      <img class="line-pic" src="img/panel-processing-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Panel processing line with roller conveyors, edge banders and CNC drilling machines">
       <div class="caps">
-        <div class="cap"><img src="img/nx-board-infeed.jpg" width="1388" height="896" loading="lazy" decoding="async" alt="Melamine particleboard sheets on the infeed rollers of a Nanxing CNC router (Nanxing product photo)"><span class="k">01 · BOARD</span><h3>Board intake</h3><p>Particleboard and MDF bought from qualified mills, checked and logged per order.</p><div class="spec">9 mm, 16 mm, 18 mm stock<br>2440 × 1220 mm sheets</div></div>
+        <div class="cap"><img src="img/panel-board-loader.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Stacked particleboard sheets on the automatic loader of a panel saw"><span class="k">01 · BOARD</span><h3>Board intake</h3><p>Particleboard and MDF bought from qualified mills, checked and logged per order.</p><div class="spec">9 mm, 16 mm, 18 mm stock<br>2440 × 1220 mm sheets</div></div>
         <div class="cap"><img src="img/nx-nesting-closeup.jpg" width="1033" height="696" loading="lazy" decoding="async" alt="Suction cups and dust hoods moving a panel on a Nanxing NCG2812E CNC router (Nanxing product photo)"><span class="k">02 · CUT</span><h3>Panel saw &amp; CNC nesting</h3><p>Straight parts are cut in stacks on computer panel saws; shaped parts and cut-outs go to CNC nesting.</p><div class="spec">Nanxing NPC330 panel saws<br>Nanxing CNC nesting centres</div></div>
         <div class="cap"><img class="render" src="img/nx-nd712dt.jpg" width="1600" height="869" loading="lazy" decoding="async" alt="Nanxing ND712DT double-station six-sided CNC drilling centre (Nanxing product photo)"><span class="k">03 · BORE</span><h3>CNC drilling</h3><p>Cam, dowel and shelf-pin holes drilled in one pass from the drawing.</p><div class="spec">Nanxing six-sided CNC drilling<br>Nanxing CNC PTP centre</div></div>
-        <div class="cap"><img src="img/nx-edge-sample.jpg" width="1397" height="775" loading="lazy" decoding="async" alt="Particleboard sample with a woodgrain edge band applied (Nanxing product photo)"><span class="k">04 · EDGE</span><h3>Edge banding &amp; grooving</h3><p>Straight edges run through automatic and double-end edge banders; curved edges are wrapped on profile machines.</p><div class="spec">PVC band, colour-matched</div></div>
+        <div class="cap"><img src="img/panel-edge-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Panel entering a Nanxing NB6S2II double-end edge banding machine"><span class="k">04 · EDGE</span><h3>Edge banding &amp; grooving</h3><p>Straight edges run through automatic and double-end edge banders; curved edges are wrapped on profile machines.</p><div class="spec">PVC band, colour-matched</div></div>
         <div class="cap"><img src="img/stock-cartons.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Stacked corrugated shipping cartons"><span class="k">05 · PACK</span><h3>RTA packing</h3><p>Panels, hardware kit and instructions boxed per set, with EPS protection.</p><div class="spec">Customer cartons &amp; labels<br>Palletised for containers</div></div>
       </div>
     </div>
   </section>
 
-  <section id="equipment" class="alt">
+  <section id="equipment">
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">Equipment</span>
@@ -519,7 +543,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     </div>
   </section>
 
-  <section id="materials">
+  <section id="materials" class="alt">
     <div class="wrap mat">
       <div class="mat-copy">
         <span class="eyebrow">Materials</span>
@@ -554,25 +578,6 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
           <span>Dimensions in mm</span>
         </div>
       </figure>
-    </div>
-  </section>
-
-  <section id="products" class="alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow">Product range</span>
-        <h2>Classroom and office storage furniture and desks made in Vietnam</h2>
-        <p class="lede">Choose a category to see the products.</p>
-      </div>
-      <div class="tiles">
-        <a class="tile" href="products/#filing-cabinets"><img src="img/p/filing-cabinet-drawers-walnut-white-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Tall filing cabinets</b><span>Tall office cabinets that combine closed storage with open display shelves.</span></span></a>
-        <a class="tile" href="products/#side-cabinets"><img src="img/p/side-cabinet-low-sage-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Side cabinets &amp; side tables</b><span>Compact cabinets and tables for beside a desk, sofa or bed.</span></span></a>
-        <a class="tile" href="products/#credenzas"><img src="img/credenza.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Credenzas &amp; sliding-door cabinets</b><span>Low storage with doors, drawers or sliding fronts for offices and meeting rooms.</span></span></a>
-        <a class="tile" href="products/#standing-desks"><img src="img/standing-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Electric standing desks</b><span>Dual-motor height-adjustable desks with MDF tops.</span></span></a>
-        <a class="tile" href="products/#training-desks"><img src="img/collaborative-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Whiteboard &amp; training desks</b><span>Mobile, tilting and modular desks for classrooms and team rooms.</span></span></a>
-        <a class="tile" href="products/#classroom-storage"><img src="img/panel-board-loader.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Classroom storage &amp; custom parts</b><span>Cubby units, carts, lockers and book displays, built to your drawings.</span></span></a>
-      </div>
-      <p class="tiles-all"><a class="btn" href="products/">View all products</a></p>
     </div>
   </section>
 
@@ -628,7 +633,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     <div class="wrap">
       <div class="sec-head"><span class="eyebrow">FAQ</span><h2>Questions buyers ask about our furniture factory in Hai Phong<span class="tp">,</span> Vietnam</h2></div>
       <div class="faq">
-        <details open><summary>Where is Huan Mao International's factory?</summary><p>Huan Mao International's factory is at Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, in northern Vietnam, close to the port of Hai Phong.</p></details>
+        <details><summary>Where is Huan Mao International's factory?</summary><p>Huan Mao International's factory is at Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, in northern Vietnam, close to the port of Hai Phong.</p></details>
         <details><summary>Is Huan Mao International a factory or a trading company?</summary><p>Huan Mao International is a manufacturer, not a trading company, with its own factory in Ke Sat Commune, Hai Phong City, Vietnam. Our team of about 100 people cuts, edge-bands, drills and packs melamine-faced particleboard and MDF parts there, mostly on Nanxing Machinery CNC equipment.</p></details>
         <details><summary>What does Huan Mao International manufacture?</summary><p>Huan Mao International manufactures wood panel furniture from melamine-faced particleboard and MDF at its factory in Hai Phong, Vietnam: classroom cubby storage, mobile storage carts, coat lockers, book displays, storage cabinets, tall filing cabinets, side cabinets, office credenzas, consoles, sliding-door cabinets, electric standing desks, collaborative, training and whiteboard desks, side tables, standing-desk tops, and custom credenzas and bench storage built to customer designs, packed flat with hardware kits.</p></details>
         <details><summary>What board materials and finishes do you use?</summary><p>Huan Mao International uses melamine-faced particleboard and MDF from 9 to 18 mm thick at its factory in Hai Phong, Vietnam, with two-side melamine faces in white, solid colours, maple and oak woodgrains, colour-matched PVC edge banding, and cam locks, dowels, insert nuts and shelf pins for assembly.</p></details>
@@ -655,9 +660,9 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
         <h2>Send us your drawings</h2>
         <p class="lede">We reply in English and Chinese, usually within one business day.</p>
         <ul class="list">
-          <li><span class="k">Email</span><a class="mono" href="mailto:sales@huanmao.co">sales@huanmao.co</a></li>
-          <li><span class="k">Phone (Vietnam)</span><a class="mono" href="tel:+84978145977">+84 978 145 977</a></li>
-          <li><span class="k">Phone (Japan)</span><a class="mono" href="tel:+818097405168">+81 80 9740 5168</a></li>
+          <li><span class="k">Email</span><a href="mailto:sales@huanmao.co">sales@huanmao.co</a></li>
+          <li><span class="k">Phone (Vietnam)</span><a href="tel:+84978145977">+84 978 145 977</a></li>
+          <li><span class="k">Phone (Japan)</span><a href="tel:+818097405168">+81 80 9740 5168</a></li>
           <li><span class="k">Address</span><span>Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, Vietnam</span></li>
         </ul>
       </div>
@@ -682,7 +687,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
 <footer>
   <div class="wrap foot">
     <div><b>Huan Mao International Company Limited</b><br><span lang="zh-Hant">環貿國際有限公司</span><br>Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, Vietnam</div>
-    <div class="mono">Tax code (MST) 0801449372<br><a href="mailto:sales@huanmao.co">sales@huanmao.co</a><br><a href="tel:+84978145977">+84 978 145 977</a> (VN)<br><a href="tel:+818097405168">+81 80 9740 5168</a> (JP)<br>© 2026 Huan Mao International</div>
+    <div>Tax code (MST) 0801449372<br><a href="mailto:sales@huanmao.co">sales@huanmao.co</a><br><a href="tel:+84978145977">+84 978 145 977</a> (VN)<br><a href="tel:+818097405168">+81 80 9740 5168</a> (JP)<br>© 2026 Huan Mao International</div>
   </div>
 </footer>
 <a class="totop" href="#top" aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>

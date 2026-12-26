@@ -84,7 +84,6 @@ T = [
  "環貿国際は、ベトナム・ハイフォンの自社工場で、お客様の図面に基づきメラミン化粧パーティクルボードとMDFで家具を製造します。教室用の小分け収納棚や収納ワゴン、オフィス用サイドキャビネット、コンソール、シェルフを、金具と一緒にフラットパックしてコンテナで出荷します。",
  "Huan Mao International sản xuất nội thất từ ván dăm phủ melamine và MDF theo bản vẽ của bạn tại nhà máy ở Hải Phòng, Việt Nam: kệ ô và xe đẩy lớp học, tủ văn phòng, tủ console và kệ, đóng gói phẳng kèm phụ kiện để xuất container."),
 ("Send drawings for a quote", "寄送圖面索取報價", "図面を送って見積もり依頼", "Gửi bản vẽ để nhận báo giá"),
-("See capabilities", "了解製程能力", "生産能力を見る", "Xem năng lực sản xuất"),
 # facts
 ("<dt>Established</dt>", "<dt>成立</dt>", "<dt>設立</dt>", "<dt>Thành lập</dt>"),
 ("<dt>Team</dt><dd>~100 people</dd>", "<dt>員工</dt><dd>約 100 人</dd>", "<dt>従業員</dt><dd>約100名</dd>", "<dt>Nhân sự</dt><dd>~100 người</dd>"),
@@ -365,10 +364,8 @@ T += [
 
 # ---------- 2026-11-08: Nanxing machine photos (owner: Nanxing permission obtained; models from owner's equipment list) ----------
 T += [
-('alt="Melamine particleboard sheets on the infeed rollers of a Nanxing CNC router (Nanxing product photo)"', 'alt="南興 CNC 開料機進料滾輪上的三聚氰胺塑合板（南興產品照）"', 'alt="南興NCルーターの供給ローラー上のメラミン化粧パーティクルボード（南興製品写真）"', 'alt="Ván dăm phủ melamine trên con lăn cấp liệu của máy CNC Nanxing (ảnh sản phẩm Nanxing)"'),
 ('alt="Suction cups and dust hoods moving a panel on a Nanxing NCG2812E CNC router (Nanxing product photo)"', 'alt="南興 NCG2812E CNC 開料機以吸盤推送板材，附吸塵罩（南興產品照）"', 'alt="南興NCG2812E NCルーターの吸着カップと集じんフードによる板材の搬送（南興製品写真）"', 'alt="Giác hút và chụp hút bụi đẩy tấm ván trên máy CNC Nanxing NCG2812E (ảnh sản phẩm Nanxing)"'),
 ('alt="Nanxing ND712DT double-station six-sided CNC drilling centre (Nanxing product photo)"', 'alt="南興 ND712DT 雙工位六面數控鑽孔中心（南興產品照）"', 'alt="南興ND712DT ダブルステーション六面NC穴あけ加工機（南興製品写真）"', 'alt="Trung tâm khoan CNC sáu mặt hai trạm Nanxing ND712DT (ảnh sản phẩm Nanxing)"'),
-('alt="Particleboard sample with a woodgrain edge band applied (Nanxing product photo)"', 'alt="貼上木紋封邊條的塑合板樣品（南興產品照）"', 'alt="木目エッジ材を貼ったパーティクルボードのサンプル（南興製品写真）"', 'alt="Mẫu ván dăm đã dán nẹp cạnh vân gỗ (ảnh sản phẩm Nanxing)"'),
 ('alt="Nanxing NPC330 computer panel saw (Nanxing product photo)"', 'alt="南興 NPC330 電腦裁板鋸（南興產品照）"', 'alt="南興NPC330 パネルソー（南興製品写真）"', 'alt="Máy cưa panel Nanxing NPC330 (ảnh sản phẩm Nanxing)"'),
 ('alt="Nanxing NCG2812LE CNC nesting line with infeed and outfeed conveyors (Nanxing product photo)"', 'alt="南興 NCG2812LE CNC 開料生產線，含進出料輸送帶（南興產品照）"', 'alt="供給・搬出コンベヤー付き南興NCG2812LE NCルーターライン（南興製品写真）"', 'alt="Dây chuyền CNC nesting Nanxing NCG2812LE có băng tải nạp và xả liệu (ảnh sản phẩm Nanxing)"'),
 ('alt="Nanxing NCP3312Z2 CNC point-to-point machining centre (Nanxing product photo)"', 'alt="南興 NCP3312Z2 CNC 點對點加工中心（南興產品照）"', 'alt="南興NCP3312Z2 NCポイント・トゥ・ポイント加工機（南興製品写真）"', 'alt="Trung tâm gia công CNC điểm-điểm Nanxing NCP3312Z2 (ảnh sản phẩm Nanxing)"'),

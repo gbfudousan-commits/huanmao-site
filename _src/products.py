@@ -8,7 +8,7 @@ the category tiles on the home page and the whole products page, in all four lan
 - `row` products reuse an <h3>/<p> row and an alt row that already live in i18n.py.
 """
 import json, os, struct
-from html import escape
+from html import escape, unescape
 
 IDX = {'en': 0, 'zh': 1, 'ja': 2, 'vi': 3}
 
@@ -207,12 +207,12 @@ class Catalogue:
                           *(c['name'] for c in d['colours'])]).replace('&amp;', '&').lower()
         img = f'<img src="{d["img"]}" width="{d["wh"][0]}" height="{d["wh"][1]}" loading="lazy" decoding="async" alt="{d["alt"]}">'
         quote = f'<a class="btn ghost sm" href="{home}?product={d["id"]}#contact">{self.ui("quote")}</a>'
-        extra = act = ''
+        img = f'<button type="button" class="zoom" aria-label="{self.ui("details")}: {d["name"]}">{img}</button>'
+        act = f'<button type="button" class="btn sm more">{self.ui("details")}</button>'
+        extra = ''
         if d['colours']:
-            img = f'<button type="button" class="zoom" aria-label="{self.ui("details")}: {d["name"]}">{img}</button>'
             sw = ''.join(f'<button type="button" class="swatch" style="--a:{c["a"]};--b:{c["b"]}" data-c="{i}" aria-label="{c["name"]}" aria-pressed="{"true" if i == 0 else "false"}"></button>' for i, c in enumerate(d['colours']))
             extra = (f'<div class="sws" role="group" aria-label="{self.ui("colours")}">{sw}</div>')
-            act = f'<button type="button" class="btn sm more">{self.ui("details")}</button>'
         return (f'<article class="pcard" id="{d["id"]}" data-q="{escape(words)}">{img}<div class="pbody"><h3>{d["name"]}</h3><p>{d["desc"]}</p>'
                 f'{extra}<div class="pact">{act}{quote}</div></div></article>')
 
@@ -235,6 +235,8 @@ class Catalogue:
         """Photos per colour for the photo viewer, as JSON."""
         out = {d['id']: [{'n': c['name'], 'alt': self.alt(d, c['name']).replace('&amp;', '&'), 'p': [[prefix + s, w, h] for s, (w, h) in c['photos']]} for c in d['colours']]
                for d in self.items if d['colours']}
+        # products with a single photo open in the same viewer, without colour buttons
+        out.update({d['id']: [{'n': '', 'alt': unescape(d['alt']), 'p': [[prefix + d['img'], *d['wh']]]}] for d in self.items if not d['colours']})
         return json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
     def names(self):

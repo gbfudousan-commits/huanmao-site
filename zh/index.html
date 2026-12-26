@@ -229,36 +229,38 @@ section.alt{background:var(--alt)}
 .cap{padding:14px 14px 20px;display:grid;gap:10px;align-content:start;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
 .cap .k{font:600 .72rem/1 var(--body);letter-spacing:.08em;color:var(--accent-text)}
 .cap p{color:var(--muted);font-size:.92rem}
-.cap .spec{font:400 .74rem/1.5 var(--mono);color:var(--ink);border-top:1px dashed var(--line);padding-top:10px}
+.cap .spec{font:500 .82rem/1.55 var(--body);color:var(--ink);border-top:1px solid var(--line);padding-top:10px}
 .cap img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:6px}
 .cap img.render{object-fit:contain;background:#fff}
 @media (max-width:1080px){.caps{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:720px){.caps{grid-template-columns:1fr 1fr}}
-@media (max-width:480px){.caps{grid-template-columns:1fr}}
+@media (min-width:721px) and (max-width:1080px){.cap{grid-column:span 2}.caps{grid-template-columns:repeat(6,minmax(0,1fr))}.cap:nth-child(n+4){grid-column:span 3}}
+/* phones: photo on the left, text on the right, so the five steps stay short */
+@media (max-width:720px){.caps{grid-template-columns:1fr;gap:12px}.cap{grid-template-columns:34% minmax(0,1fr);column-gap:14px;row-gap:6px;padding:14px;grid-template-rows:auto auto auto 1fr}.cap img{grid-row:1/span 4;aspect-ratio:1;margin:0}.cap>:not(img){grid-column:2}.cap .spec{padding-top:8px}}
 
-/* photos of the panel line */
-.line-pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:18px}
-.line-pics img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
-@media (max-width:720px){.line-pics{grid-template-columns:1fr 1fr;gap:12px}.line-pics img:first-child{grid-column:1/-1}}
+/* wide photo of the panel line */
+.line-pic{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:50% 40%;border-radius:14px;margin-bottom:20px}
+@media (max-width:720px){.line-pic{aspect-ratio:16/9;margin-bottom:12px}}
 
 /* equipment */
-.equip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.equip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .eq{margin:0;display:grid;gap:10px;align-content:start;min-width:0;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow)}
 .eq img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#fff;border-radius:10px}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .eq img,:root:not([data-theme="light"]) .cap img.render{filter:brightness(.88)}}
 :root[data-theme="dark"] .eq img,:root[data-theme="dark"] .cap img.render{filter:brightness(.88)}
 .eq-credit{margin-top:22px;color:var(--muted);font-size:.8rem;text-align:center}
-.eq figcaption{display:grid;gap:5px}
+.eq figcaption{display:grid;gap:5px;min-width:0;grid-template-columns:minmax(0,1fr);align-content:start;overflow-wrap:anywhere}
 .eq .k{justify-self:start;font:600 .68rem/1 var(--body);letter-spacing:.1em;color:var(--accent-text);background:var(--accent-soft);padding:5px 8px;border-radius:6px}
-.eq .model{font:400 .76rem/1.4 var(--mono);color:var(--ink)}
+.eq .model{font:500 .84rem/1.45 var(--body);color:var(--ink)}
 .eq p{color:var(--muted);font-size:.9rem}
-@media (max-width:980px){.equip{grid-template-columns:1fr 1fr}}
-@media (max-width:480px){.equip{grid-template-columns:1fr}}
+@media (max-width:980px){.equip{grid-template-columns:1fr 1fr}.eq:last-child{grid-column:1/-1}}
+@media (max-width:720px){.equip{grid-template-columns:1fr;gap:12px}.eq{padding:14px}.eq:has(img){grid-template-columns:34% minmax(0,1fr);gap:14px}.eq img{aspect-ratio:1}}
 
 /* materials + cut plan */
 .mat{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
 .mat > *{min-width:0}
 .mat-copy{display:grid;gap:16px}
+.mat .list{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 20px;box-shadow:var(--shadow)}
+.mat .list li:last-child{border-bottom:0}
 @media (max-width:900px){.mat{grid-template-columns:1fr}}
 .sheet{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
 .sheet-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:400 .72rem/1.4 var(--mono);color:var(--muted);margin-bottom:12px}
@@ -291,6 +293,7 @@ section.alt{background:var(--alt)}
 .mnav nav .secs{margin-top:20px;grid-template-columns:1fr 1fr;column-gap:20px}
 @media (max-width:1020px){.mnav{display:block}.nav{gap:10px}}
 @media (max-width:400px){.nav .btn{white-space:nowrap;padding:12px 14px;font-size:.88rem}}
+@media (max-width:375px){.nav .btn{padding:12px 10px;font-size:.84rem}}
 @media (max-width:350px){.brand small{display:none}.brand b{font-size:.9rem}.nav .btn{padding:12px 10px;font-size:.8rem}}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .tile{display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);text-decoration:none}
@@ -304,7 +307,7 @@ section.alt{background:var(--alt)}
 .cat-head{padding-block:48px 28px}
 .cat-head .wrap{display:grid;gap:12px}
 .cat-head h1{font-size:clamp(1.8rem,3vw,2.8rem)}
-.cat-main{display:grid;grid-template-columns:17.5rem minmax(0,1fr);gap:40px;align-items:start;padding-bottom:88px}
+.cat-main{display:grid;grid-template-columns:15.5rem minmax(0,1fr);gap:36px;align-items:start;padding-bottom:88px}
 .side{position:sticky;top:120px;display:grid;gap:14px;max-height:calc(100vh - 140px);overflow:auto;padding:2px}
 .side ul{list-style:none;margin:0;padding:0}
 .side a{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:8px;text-decoration:none;font-size:.94rem;font-weight:500;line-height:1.35}
@@ -319,7 +322,7 @@ section.alt{background:var(--alt)}
 .pcat{padding-block:0 56px;scroll-margin-top:6px}
 .pcat h2{font-size:clamp(1.35rem,2vw,1.8rem)}
 .pcat .lede{font-size:1rem;margin:6px 0 20px}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18.5rem),1fr));gap:22px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16.5rem),1fr));gap:20px}
 .pcard{display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
 .pcard.hit{outline:2px solid var(--accent);outline-offset:3px}
 .pcard img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--alt)}
@@ -331,7 +334,9 @@ section.alt{background:var(--alt)}
 .swatch{width:28px;height:28px;padding:0;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--muted);background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);cursor:pointer}
 .swatch[aria-pressed="true"]{box-shadow:0 0 0 2px var(--accent)}
 .pact{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
-.btn.sm{padding:9px 15px;font-size:.88rem}
+.btn.sm{padding:9px 12px;font-size:.88rem}
+.pact .btn{flex:1 1 auto}
+.vside .pact .btn{flex:0 1 auto;padding-inline:20px}
 .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .chips li{font-size:.86rem;padding:5px 10px;border-radius:6px;background:var(--alt)}
 .viewer{width:min(1080px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:14px;background:var(--surface);color:var(--ink);overflow:auto}
@@ -348,7 +353,10 @@ section.alt{background:var(--alt)}
 .vclose{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer}
 @media (max-width:980px){.cat-main{grid-template-columns:minmax(0,1fr);gap:20px}.side{position:static;max-height:none;overflow:visible}.js .side>nav{display:none}.pickers{display:grid;grid-template-columns:1fr 1fr}}
 @media (min-width:981px){.pickers{display:grid}.pickers .pick{display:none}}
-@media (max-width:560px){.pickers{grid-template-columns:1fr}}
+@media (max-width:560px){.pickers{grid-template-columns:1fr}
+/* phones: two products per row; the description is in the photo view */
+.pgrid{grid-template-columns:1fr 1fr;gap:12px}.pcard.custom{grid-column:1/-1}.pcard:not(.custom) .pbody{padding:12px;gap:6px}.pcard:not(.custom) .pbody p,.pcard .more{display:none}.pcard h3{font-size:.98rem;line-height:1.35}.pcard .swatch{width:24px;height:24px}.pcard .sws{gap:5px}}
+@media (min-width:700px){.pcard.custom{grid-column:1/-1;flex-direction:row}.pcard.custom img{width:42%;aspect-ratio:16/9}.pcard.custom .pbody{justify-content:center;gap:16px;padding:24px 28px}.pcard.custom .pact{margin-top:0}.pcard.custom .btn{flex:0 1 auto;padding-inline:20px}}
 @media (max-width:760px){.vin{grid-template-columns:minmax(0,1fr)}.thumbs{grid-template-columns:repeat(6,1fr)}}
 
 /* OEM / ODM */
@@ -382,6 +390,7 @@ section.alt{background:var(--alt)}
 
 /* faq */
 .faq{display:grid;gap:12px;max-width:64rem;margin:0 auto}
+@media (min-width:900px){.faq{grid-template-columns:1fr 1fr;align-items:start;max-width:84rem}}
 .faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 22px;box-shadow:var(--shadow)}
 .faq summary{cursor:pointer;font:600 1.04rem/1.4 var(--display);list-style:none;display:flex;justify-content:space-between;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
@@ -436,9 +445,9 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
       <span><b>HUAN MAO</b><small>INTERNATIONAL</small></span>
     </a>
     <nav aria-label="頁面導覽"><ul>
+      <li class="has-menu"><a href="products/">產品</a><ul class="drop"><li><a href="products/#all">全部產品</a></li><li><a href="products/#filing-cabinets">文件高櫃</a></li><li><a href="products/#side-cabinets">邊櫃與邊几</a></li><li><a href="products/#credenzas">辦公矮櫃與推拉門櫃</a></li><li><a href="products/#standing-desks">電動升降桌</a></li><li><a href="products/#training-desks">白板桌與培訓桌</a></li><li><a href="products/#classroom-storage">教室收納與訂製板件</a></li></ul></li>
       <li><a href="#capabilities">製程能力</a></li>
       <li><a href="#equipment">生產設備</a></li>
-      <li class="has-menu"><a href="products/">產品</a><ul class="drop"><li><a href="products/#all">全部產品</a></li><li><a href="products/#filing-cabinets">文件高櫃</a></li><li><a href="products/#side-cabinets">邊櫃與邊几</a></li><li><a href="products/#credenzas">辦公矮櫃與推拉門櫃</a></li><li><a href="products/#standing-desks">電動升降桌</a></li><li><a href="products/#training-desks">白板桌與培訓桌</a></li><li><a href="products/#classroom-storage">教室收納與訂製板件</a></li></ul></li>
       <li><a href="#oem-odm">OEM 與 ODM</a></li>
       <li><a href="#factory">工廠</a></li>
       <li><a href="#faq">常見問題</a></li>
@@ -471,34 +480,49 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     </dl>
       <div class="cta">
           <a class="btn" href="#contact">寄送圖面索取報價</a>
-          <a class="btn ghost" href="#capabilities">了解製程能力</a>
+          <a class="btn ghost" href="products/">查看全部產品</a>
         </div>
     </div>
   </div>
 
-  <section id="capabilities">
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">產品系列</span>
+        <h2>越南製造的教室與辦公收納家具及桌類</h2>
+        <p class="lede">選擇類別，查看產品與照片。</p>
+      </div>
+      <div class="tiles">
+        <a class="tile" href="products/#filing-cabinets"><img src="../img/p/filing-cabinet-drawers-walnut-white-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>文件高櫃</b><span>結合門片收納與開放展示層架的辦公高櫃。</span></span></a>
+        <a class="tile" href="products/#side-cabinets"><img src="../img/p/side-cabinet-low-sage-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>邊櫃與邊几</b><span>適合放在書桌、沙發或床邊的小型櫃與邊几。</span></span></a>
+        <a class="tile" href="products/#credenzas"><img src="../img/credenza.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>辦公矮櫃與推拉門櫃</b><span>附門片、抽屜或推拉門的低矮收納，適合辦公室與會議室。</span></span></a>
+        <a class="tile" href="products/#standing-desks"><img src="../img/standing-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>電動升降桌</b><span>雙馬達升降桌，搭配 MDF 桌板。</span></span></a>
+        <a class="tile" href="products/#training-desks"><img src="../img/collaborative-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>白板桌與培訓桌</b><span>可移動、可傾斜、可拼接的桌子，適合教室與討論空間。</span></span></a>
+        <a class="tile" href="products/#classroom-storage"><img src="../img/panel-board-loader.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>教室收納與訂製板件</b><span>置物格櫃、收納推車、衣帽櫃與書架，依您的圖面生產。</span></span></a>
+      </div>
+      <p class="tiles-all"><a class="btn" href="products/">查看全部產品</a></p>
+    </div>
+  </section>
+
+  <section id="capabilities" class="alt">
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">我們做什麼</span>
         <h2>組裝式（RTA）家具板材加工：從原板到裝箱一條龍</h2>
         <p class="lede">我們把塑合板與 MDF 製成櫃子、桌子與收納家具。以下每道工序都在海防工廠內完成，尺寸精度與品質全程自主掌控。</p>
       </div>
-      <div class="line-pics">
-        <img src="../img/panel-processing-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="板材加工生產線：滾筒輸送帶、封邊機與 CNC 鑽孔設備">
-        <img src="../img/panel-board-loader.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="電腦裁板鋸自動上料機上的整疊塑合板">
-        <img src="../img/panel-edge-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="板件送入南興 NB6S2II 雙端封邊機">
-      </div>
+      <img class="line-pic" src="../img/panel-processing-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="板材加工生產線：滾筒輸送帶、封邊機與 CNC 鑽孔設備">
       <div class="caps">
-        <div class="cap"><img src="../img/nx-board-infeed.jpg" width="1388" height="896" loading="lazy" decoding="async" alt="南興 CNC 開料機進料滾輪上的三聚氰胺塑合板（南興產品照）"><span class="k">01 · 進料</span><h3>板材進料</h3><p>向合格板廠採購塑合板與 MDF，依訂單檢驗並登記。</p><div class="spec">9 mm、16 mm、18 mm 板厚<br>2440 × 1220 mm 標準板</div></div>
+        <div class="cap"><img src="../img/panel-board-loader.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="電腦裁板鋸自動上料機上的整疊塑合板"><span class="k">01 · 進料</span><h3>板材進料</h3><p>向合格板廠採購塑合板與 MDF，依訂單檢驗並登記。</p><div class="spec">9 mm、16 mm、18 mm 板厚<br>2440 × 1220 mm 標準板</div></div>
         <div class="cap"><img src="../img/nx-nesting-closeup.jpg" width="1033" height="696" loading="lazy" decoding="async" alt="南興 NCG2812E CNC 開料機以吸盤推送板材，附吸塵罩（南興產品照）"><span class="k">02 · 開料</span><h3>電腦裁板鋸與 CNC 開料</h3><p>直料以電腦裁板鋸疊板裁切；異形件與開孔交給 CNC 開料中心。</p><div class="spec">南興 NPC330 電腦裁板鋸<br>南興 CNC 開料中心</div></div>
         <div class="cap"><img class="render" src="../img/nx-nd712dt.jpg" width="1600" height="869" loading="lazy" decoding="async" alt="南興 ND712DT 雙工位六面數控鑽孔中心（南興產品照）"><span class="k">03 · 鑽孔</span><h3>CNC 排鑽</h3><p>依圖面一次完成三合一、木榫與層板粒孔位。</p><div class="spec">南興六面數控鑽孔中心<br>南興 CNC 點對點加工中心</div></div>
-        <div class="cap"><img src="../img/nx-edge-sample.jpg" width="1397" height="775" loading="lazy" decoding="async" alt="貼上木紋封邊條的塑合板樣品（南興產品照）"><span class="k">04 · 封邊</span><h3>封邊與開槽</h3><p>直邊以自動封邊機與雙端封邊機加工；弧邊以仿形包邊機包覆。</p><div class="spec">PVC 封邊條，同色搭配</div></div>
+        <div class="cap"><img src="../img/panel-edge-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="板件送入南興 NB6S2II 雙端封邊機"><span class="k">04 · 封邊</span><h3>封邊與開槽</h3><p>直邊以自動封邊機與雙端封邊機加工；弧邊以仿形包邊機包覆。</p><div class="spec">PVC 封邊條，同色搭配</div></div>
         <div class="cap"><img src="../img/stock-cartons.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="堆疊的瓦楞紙出貨箱"><span class="k">05 · 包裝</span><h3>RTA 平板包裝</h3><p>板件、五金包與說明書按套裝箱，以保麗龍保護。</p><div class="spec">客戶指定紙箱與標籤<br>打板上貨櫃</div></div>
       </div>
     </div>
   </section>
 
-  <section id="equipment" class="alt">
+  <section id="equipment">
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">生產設備</span>
@@ -520,7 +544,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     </div>
   </section>
 
-  <section id="materials">
+  <section id="materials" class="alt">
     <div class="wrap mat">
       <div class="mat-copy">
         <span class="eyebrow">材料</span>
@@ -555,25 +579,6 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
           <span>單位：mm</span>
         </div>
       </figure>
-    </div>
-  </section>
-
-  <section id="products" class="alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow">產品系列</span>
-        <h2>越南製造的教室與辦公收納家具及桌類</h2>
-        <p class="lede">選擇類別，查看產品與照片。</p>
-      </div>
-      <div class="tiles">
-        <a class="tile" href="products/#filing-cabinets"><img src="../img/p/filing-cabinet-drawers-walnut-white-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>文件高櫃</b><span>結合門片收納與開放展示層架的辦公高櫃。</span></span></a>
-        <a class="tile" href="products/#side-cabinets"><img src="../img/p/side-cabinet-low-sage-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>邊櫃與邊几</b><span>適合放在書桌、沙發或床邊的小型櫃與邊几。</span></span></a>
-        <a class="tile" href="products/#credenzas"><img src="../img/credenza.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>辦公矮櫃與推拉門櫃</b><span>附門片、抽屜或推拉門的低矮收納，適合辦公室與會議室。</span></span></a>
-        <a class="tile" href="products/#standing-desks"><img src="../img/standing-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>電動升降桌</b><span>雙馬達升降桌，搭配 MDF 桌板。</span></span></a>
-        <a class="tile" href="products/#training-desks"><img src="../img/collaborative-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>白板桌與培訓桌</b><span>可移動、可傾斜、可拼接的桌子，適合教室與討論空間。</span></span></a>
-        <a class="tile" href="products/#classroom-storage"><img src="../img/panel-board-loader.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>教室收納與訂製板件</b><span>置物格櫃、收納推車、衣帽櫃與書架，依您的圖面生產。</span></span></a>
-      </div>
-      <p class="tiles-all"><a class="btn" href="products/">查看全部產品</a></p>
     </div>
   </section>
 
@@ -629,7 +634,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     <div class="wrap">
       <div class="sec-head"><span class="eyebrow">常見問題</span><h2>關於我們越南海防家具工廠，採購常問的問題</h2></div>
       <div class="faq">
-        <details open><summary>環貿國際的工廠在哪裡？</summary><p>環貿國際的工廠位於越南北部海防市 Ke Sat 社（Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City），鄰近海防港。</p></details>
+        <details><summary>環貿國際的工廠在哪裡？</summary><p>環貿國際的工廠位於越南北部海防市 Ke Sat 社（Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City），鄰近海防港。</p></details>
         <details><summary>環貿國際是工廠還是貿易公司？</summary><p>環貿國際是製造商，不是貿易公司，在越南海防市 Ke Sat 社設有自有工廠。約 100 名員工在廠內完成三聚氰胺貼面塑合板與 MDF 板件的開料、封邊、鑽孔與包裝，設備以南興裝備的 CNC 機台為主。</p></details>
         <details><summary>環貿國際生產哪些產品？</summary><p>環貿國際在越南海防的工廠以三聚氰胺貼面塑合板與 MDF 生產板式家具：教室置物格櫃、移動收納推車、衣帽櫃、書架、收納櫃、文件高櫃、邊櫃、辦公邊櫃、矮櫃、推拉門櫃、電動升降桌、協作桌、培訓桌與白板桌、邊几、升降桌桌板，以及依客戶設計生產的訂製邊櫃與收納長凳，連同五金包平板包裝出貨。</p></details>
         <details><summary>使用哪些板材與表面處理？</summary><p>環貿國際在越南海防的工廠使用 9 至 18 mm 厚的三聚氰胺貼面塑合板與 MDF，雙面三聚氰胺貼面有白色、素色、楓木與橡木木紋，搭配同色 PVC 封邊條，組裝則使用三合一偏心件、木榫、預埋螺母與層板粒。</p></details>
@@ -656,9 +661,9 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
         <h2>寄給我們您的圖面</h2>
         <p class="lede">我們以英文或中文回覆，通常在一個工作天內。</p>
         <ul class="list">
-          <li><span class="k">電子郵件</span><a class="mono" href="mailto:sales@huanmao.co">sales@huanmao.co</a></li>
-          <li><span class="k">電話（越南）</span><a class="mono" href="tel:+84978145977">+84 978 145 977</a></li>
-          <li><span class="k">電話（日本）</span><a class="mono" href="tel:+818097405168">+81 80 9740 5168</a></li>
+          <li><span class="k">電子郵件</span><a href="mailto:sales@huanmao.co">sales@huanmao.co</a></li>
+          <li><span class="k">電話（越南）</span><a href="tel:+84978145977">+84 978 145 977</a></li>
+          <li><span class="k">電話（日本）</span><a href="tel:+818097405168">+81 80 9740 5168</a></li>
           <li><span class="k">地址</span><span>越南海防市<br>Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, Vietnam</span></li>
         </ul>
       </div>
@@ -683,7 +688,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
 <footer>
   <div class="wrap foot">
     <div><b>Huan Mao International Company Limited</b><br><span lang="zh-Hant">環貿國際有限公司</span><br>Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, Vietnam</div>
-    <div class="mono">稅號（MST）0801449372<br><a href="mailto:sales@huanmao.co">sales@huanmao.co</a><br><a href="tel:+84978145977">+84 978 145 977</a> (VN)<br><a href="tel:+818097405168">+81 80 9740 5168</a> (JP)<br>© 2026 Huan Mao International</div>
+    <div>稅號（MST）0801449372<br><a href="mailto:sales@huanmao.co">sales@huanmao.co</a><br><a href="tel:+84978145977">+84 978 145 977</a> (VN)<br><a href="tel:+818097405168">+81 80 9740 5168</a> (JP)<br>© 2026 Huan Mao International</div>
   </div>
 </footer>
 <a class="totop" href="#top" aria-label="回到頁首"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>

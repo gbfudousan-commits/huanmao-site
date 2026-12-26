@@ -119,14 +119,14 @@
       var b=document.createElement('button'),im=new Image();b.type='button';b.setAttribute('aria-label','{{t:photo}} '+(k+1));
       im.src=p[0];im.alt='';b.appendChild(im);b.onclick=function(){photo(c,k);};box.appendChild(b);
     });
-    photo(c,0);
+    box.hidden=c.p.length<2;photo(c,0);
   }
   function view(card){
     open=card;
     $('v-name').textContent=card.querySelector('h3').textContent;
     $('v-desc').textContent=card.querySelector('.pbody p').textContent;
     $('v-quote').href=card.querySelector('.pact a').getAttribute('href');
-    $('v-sws').innerHTML=card.querySelector('.sws').innerHTML;
+    var sw=card.querySelector('.sws');$('v-sws').innerHTML=sw?sw.innerHTML:'';$('v-sws').hidden=!sw;
     all('.swatch',$('v-sws')).forEach(function(b,i){b.onclick=function(){colour(i);};});
     colour(+card.dataset.c||0);dlg.showModal();
   }
