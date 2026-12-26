@@ -70,7 +70,7 @@
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Classroom and daycare storage furniture", "description": "Cubby units, mobile carts on casters, coat lockers, book displays and lockable storage cabinets."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Consoles and sideboards", "description": "Two-door consoles with open centre shelving."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tủ hồ sơ cao", "description": "Tủ văn phòng kết hợp cánh cao suốt, ngăn kéo hoặc ngăn cánh với kệ mở."}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tủ cạnh", "description": "Tủ nhỏ gọn hai ngăn kéo có kệ mở, rộng 960 hoặc 480 mm."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tủ cạnh", "description": "Tủ nhỏ gọn hai ngăn kéo có kệ mở."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Office credenzas", "description": "Drawer, locking door and adjustable shelf in one unit."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sliding-door cabinets", "description": "Low storage with aluminium track and cable cut-outs."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Electric standing desks", "description": "Dual-motor height-adjustable desks with MDF tops from 1200 × 600 to 1800 × 800 mm."}},
@@ -236,6 +236,11 @@ section.alt{background:var(--alt)}
 @media (max-width:720px){.caps{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.caps{grid-template-columns:1fr}}
 
+/* photos of the panel line */
+.line-pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:18px}
+.line-pics img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
+@media (max-width:720px){.line-pics{grid-template-columns:1fr 1fr;gap:12px}.line-pics img:first-child{grid-column:1/-1}}
+
 /* equipment */
 .equip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .eq{margin:0;display:grid;gap:10px;align-content:start;min-width:0;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow)}
@@ -293,7 +298,6 @@ section.alt{background:var(--alt)}
 .tile-t{display:grid;gap:4px;padding:16px 18px 20px;color:var(--muted);font-size:.9rem}
 .tile b{font:700 1.12rem/1.3 var(--display);color:var(--ink)}
 .tile:hover b{color:var(--accent-text)}
-.cubby{display:block;width:100%;aspect-ratio:3/2;padding:6%;background:var(--accent-soft);color:var(--accent)}
 .tiles-all{margin-top:32px;text-align:center}
 @media (max-width:980px){.tiles{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.tiles{gap:12px}.tile-t{padding:12px 12px 14px}.tile-t>span{display:none}.tile b{font-size:.95rem}}
@@ -323,14 +327,11 @@ section.alt{background:var(--alt)}
 .pcard .zoom{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}
 .pbody{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
 .pbody p{color:var(--muted);font-size:.9rem}
-.pbody .dim{color:var(--ink);font-size:.86rem}
 .sws{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:4px}
 .swatch{width:28px;height:28px;padding:0;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--muted);background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);cursor:pointer}
 .swatch[aria-pressed="true"]{box-shadow:0 0 0 2px var(--accent)}
-.swn{font-size:.84rem;color:var(--muted)}
 .pact{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
 .btn.sm{padding:9px 15px;font-size:.88rem}
-.custom .cubby{aspect-ratio:4/3}
 .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .chips li{font-size:.86rem;padding:5px 10px;border-radius:6px;background:var(--alt)}
 .viewer{width:min(1080px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:14px;background:var(--surface);color:var(--ink);overflow:auto}
@@ -482,6 +483,11 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
         <h2>Gia công ván đồ nội thất lắp ráp (RTA), từ tấm nguyên liệu đến thùng hàng</h2>
         <p class="lede">Chúng tôi biến ván dăm và MDF thành tủ, bàn và kệ hoàn chỉnh. Mọi công đoạn dưới đây đều thực hiện tại nhà máy Hải Phòng, đảm bảo kiểm soát dung sai và chất lượng hoàn thiện.</p>
       </div>
+      <div class="line-pics">
+        <img src="../img/panel-processing-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Dây chuyền gia công ván với băng tải con lăn, máy dán cạnh và máy khoan CNC">
+        <img src="../img/panel-board-loader.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Chồng ván dăm trên bộ cấp liệu tự động của máy cưa panel">
+        <img src="../img/panel-edge-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Tấm ván đi vào máy dán cạnh hai đầu Nanxing NB6S2II">
+      </div>
       <div class="caps">
         <div class="cap"><img src="../img/nx-board-infeed.jpg" width="1388" height="896" loading="lazy" decoding="async" alt="Ván dăm phủ melamine trên con lăn cấp liệu của máy CNC Nanxing (ảnh sản phẩm Nanxing)"><span class="k">01 · VÁN</span><h3>Nhập ván</h3><p>Ván dăm và MDF mua từ các nhà máy đạt chuẩn, kiểm tra và ghi nhận theo từng đơn hàng.</p><div class="spec">Độ dày 9 mm, 16 mm, 18 mm<br>Tấm 2440 × 1220 mm</div></div>
         <div class="cap"><img src="../img/nx-nesting-closeup.jpg" width="1033" height="696" loading="lazy" decoding="async" alt="Giác hút và chụp hút bụi đẩy tấm ván trên máy CNC Nanxing NCG2812E (ảnh sản phẩm Nanxing)"><span class="k">02 · CẮT</span><h3>Cưa panel &amp; cắt CNC</h3><p>Chi tiết thẳng được cưa theo chồng trên máy cưa panel; chi tiết định hình và lỗ khoét chuyển sang máy CNC nesting.</p><div class="spec">Cưa panel Nanxing NPC330<br>Máy CNC nesting Nanxing</div></div>
@@ -557,7 +563,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
       <div class="sec-head">
         <span class="eyebrow">Dòng sản phẩm</span>
         <h2>Nội thất lưu trữ và bàn cho lớp học và văn phòng sản xuất tại Việt Nam</h2>
-        <p class="lede">Chọn nhóm để xem sản phẩm, màu sắc và kích thước.</p>
+        <p class="lede">Chọn nhóm để xem sản phẩm và hình ảnh.</p>
       </div>
       <div class="tiles">
         <a class="tile" href="products/#filing-cabinets"><img src="../img/p/filing-cabinet-drawers-walnut-white-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Tủ hồ sơ cao</b><span>Tủ văn phòng cao, kết hợp ngăn kín với kệ trưng bày mở.</span></span></a>
@@ -565,7 +571,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
         <a class="tile" href="products/#credenzas"><img src="../img/credenza.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Tủ thấp &amp; tủ cửa lùa</b><span>Tủ thấp có cánh, ngăn kéo hoặc cửa lùa cho văn phòng và phòng họp.</span></span></a>
         <a class="tile" href="products/#standing-desks"><img src="../img/standing-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Bàn nâng hạ điện</b><span>Bàn nâng hạ hai động cơ, mặt bàn MDF.</span></span></a>
         <a class="tile" href="products/#training-desks"><img src="../img/collaborative-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Bàn bảng trắng &amp; bàn đào tạo</b><span>Bàn di động, nghiêng và ghép module cho lớp học và phòng làm việc nhóm.</span></span></a>
-        <a class="tile" href="products/#classroom-storage"><svg class="cubby" viewBox="0 0 240 160" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true"><rect x="40" y="26" width="160" height="104" rx="4"/><path d="M40 78h160M93 26v104M147 26v104M56 130v10M184 130v10"/></svg><span class="tile-t"><b>Tủ kệ lớp học &amp; chi tiết đặt làm</b><span>Kệ ô, xe đẩy, tủ để đồ và kệ sách, sản xuất theo bản vẽ của bạn.</span></span></a>
+        <a class="tile" href="products/#classroom-storage"><img src="../img/panel-board-loader.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Tủ kệ lớp học &amp; chi tiết đặt làm</b><span>Kệ ô, xe đẩy, tủ để đồ và kệ sách, sản xuất theo bản vẽ của bạn.</span></span></a>
       </div>
       <p class="tiles-all"><a class="btn" href="products/">Xem tất cả sản phẩm</a></p>
     </div>

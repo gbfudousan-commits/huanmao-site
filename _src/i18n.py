@@ -439,5 +439,11 @@ T += [
 # Product names and descriptions of the catalogue itself live in products.py.
 T += [
 ('"name": "Tall filing cabinets", "description": "Office cabinets that combine full-height doors, drawers or cupboards with open shelves."', '"name": "文件高櫃", "description": "結合通高門、抽屜或門片櫃與開放層架的辦公高櫃。"', '"name": "書庫・ハイキャビネット", "description": "全高の扉、引き出し、扉付き収納とオープン棚を組み合わせたオフィス用キャビネット。"', '"name": "Tủ hồ sơ cao", "description": "Tủ văn phòng kết hợp cánh cao suốt, ngăn kéo hoặc ngăn cánh với kệ mở."'),
-('"name": "Side cabinets", "description": "Compact two-drawer cabinets, 960 or 480 mm wide, with open shelves."', '"name": "邊櫃", "description": "雙抽屜小型櫃，寬 960 或 480 mm，附開放層架。"', '"name": "サイドキャビネット", "description": "引き出し2段とオープン棚付きの小型キャビネット。幅960 mmまたは480 mm。"', '"name": "Tủ cạnh", "description": "Tủ nhỏ gọn hai ngăn kéo có kệ mở, rộng 960 hoặc 480 mm."'),
+('"name": "Side cabinets", "description": "Compact two-drawer cabinets with open shelves."', '"name": "邊櫃", "description": "雙抽屜小型櫃，附開放層架。"', '"name": "サイドキャビネット", "description": "引き出し2段とオープン棚付きの小型キャビネット。"', '"name": "Tủ cạnh", "description": "Tủ nhỏ gọn hai ngăn kéo có kệ mở."'),
+]
+# ---------- 2026-12-26: panel processing photos ----------
+T += [
+('alt="Panel processing line with roller conveyors, edge banders and CNC drilling machines"', 'alt="板材加工生產線：滾筒輸送帶、封邊機與 CNC 鑽孔設備"', 'alt="ローラーコンベヤー、エッジバンダー、NC穴あけ機が並ぶ板材加工ライン"', 'alt="Dây chuyền gia công ván với băng tải con lăn, máy dán cạnh và máy khoan CNC"'),
+('alt="Stacked particleboard sheets on the automatic loader of a panel saw"', 'alt="電腦裁板鋸自動上料機上的整疊塑合板"', 'alt="パネルソーの自動供給機に積まれたパーティクルボード"', 'alt="Chồng ván dăm trên bộ cấp liệu tự động của máy cưa panel"'),
+('alt="Panel entering a Nanxing NB6S2II double-end edge banding machine"', 'alt="板件送入南興 NB6S2II 雙端封邊機"', 'alt="南興 NB6S2II 両端エッジバンダーに送り込まれるパネル"', 'alt="Tấm ván đi vào máy dán cạnh hai đầu Nanxing NB6S2II"'),
 ]

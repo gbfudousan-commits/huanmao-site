@@ -70,7 +70,7 @@
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Classroom and daycare storage furniture", "description": "Cubby units, mobile carts on casters, coat lockers, book displays and lockable storage cabinets."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Consoles and sideboards", "description": "Two-door consoles with open centre shelving."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "文件高櫃", "description": "結合通高門、抽屜或門片櫃與開放層架的辦公高櫃。"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "邊櫃", "description": "雙抽屜小型櫃，寬 960 或 480 mm，附開放層架。"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "邊櫃", "description": "雙抽屜小型櫃，附開放層架。"}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Office credenzas", "description": "Drawer, locking door and adjustable shelf in one unit."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sliding-door cabinets", "description": "Low storage with aluminium track and cable cut-outs."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Electric standing desks", "description": "Dual-motor height-adjustable desks with MDF tops from 1200 × 600 to 1800 × 800 mm."}},
@@ -236,6 +236,11 @@ section.alt{background:var(--alt)}
 @media (max-width:720px){.caps{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.caps{grid-template-columns:1fr}}
 
+/* photos of the panel line */
+.line-pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:18px}
+.line-pics img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
+@media (max-width:720px){.line-pics{grid-template-columns:1fr 1fr;gap:12px}.line-pics img:first-child{grid-column:1/-1}}
+
 /* equipment */
 .equip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .eq{margin:0;display:grid;gap:10px;align-content:start;min-width:0;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow)}
@@ -293,7 +298,6 @@ section.alt{background:var(--alt)}
 .tile-t{display:grid;gap:4px;padding:16px 18px 20px;color:var(--muted);font-size:.9rem}
 .tile b{font:700 1.12rem/1.3 var(--display);color:var(--ink)}
 .tile:hover b{color:var(--accent-text)}
-.cubby{display:block;width:100%;aspect-ratio:3/2;padding:6%;background:var(--accent-soft);color:var(--accent)}
 .tiles-all{margin-top:32px;text-align:center}
 @media (max-width:980px){.tiles{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.tiles{gap:12px}.tile-t{padding:12px 12px 14px}.tile-t>span{display:none}.tile b{font-size:.95rem}}
@@ -323,14 +327,11 @@ section.alt{background:var(--alt)}
 .pcard .zoom{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}
 .pbody{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
 .pbody p{color:var(--muted);font-size:.9rem}
-.pbody .dim{color:var(--ink);font-size:.86rem}
 .sws{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:4px}
 .swatch{width:28px;height:28px;padding:0;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--muted);background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);cursor:pointer}
 .swatch[aria-pressed="true"]{box-shadow:0 0 0 2px var(--accent)}
-.swn{font-size:.84rem;color:var(--muted)}
 .pact{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
 .btn.sm{padding:9px 15px;font-size:.88rem}
-.custom .cubby{aspect-ratio:4/3}
 .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .chips li{font-size:.86rem;padding:5px 10px;border-radius:6px;background:var(--alt)}
 .viewer{width:min(1080px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:14px;background:var(--surface);color:var(--ink);overflow:auto}
@@ -482,6 +483,11 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
         <h2>組裝式（RTA）家具板材加工：從原板到裝箱一條龍</h2>
         <p class="lede">我們把塑合板與 MDF 製成櫃子、桌子與收納家具。以下每道工序都在海防工廠內完成，尺寸精度與品質全程自主掌控。</p>
       </div>
+      <div class="line-pics">
+        <img src="../img/panel-processing-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="板材加工生產線：滾筒輸送帶、封邊機與 CNC 鑽孔設備">
+        <img src="../img/panel-board-loader.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="電腦裁板鋸自動上料機上的整疊塑合板">
+        <img src="../img/panel-edge-line.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="板件送入南興 NB6S2II 雙端封邊機">
+      </div>
       <div class="caps">
         <div class="cap"><img src="../img/nx-board-infeed.jpg" width="1388" height="896" loading="lazy" decoding="async" alt="南興 CNC 開料機進料滾輪上的三聚氰胺塑合板（南興產品照）"><span class="k">01 · 進料</span><h3>板材進料</h3><p>向合格板廠採購塑合板與 MDF，依訂單檢驗並登記。</p><div class="spec">9 mm、16 mm、18 mm 板厚<br>2440 × 1220 mm 標準板</div></div>
         <div class="cap"><img src="../img/nx-nesting-closeup.jpg" width="1033" height="696" loading="lazy" decoding="async" alt="南興 NCG2812E CNC 開料機以吸盤推送板材，附吸塵罩（南興產品照）"><span class="k">02 · 開料</span><h3>電腦裁板鋸與 CNC 開料</h3><p>直料以電腦裁板鋸疊板裁切；異形件與開孔交給 CNC 開料中心。</p><div class="spec">南興 NPC330 電腦裁板鋸<br>南興 CNC 開料中心</div></div>
@@ -557,7 +563,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
       <div class="sec-head">
         <span class="eyebrow">產品系列</span>
         <h2>越南製造的教室與辦公收納家具及桌類</h2>
-        <p class="lede">選擇類別，查看產品、顏色與尺寸。</p>
+        <p class="lede">選擇類別，查看產品與照片。</p>
       </div>
       <div class="tiles">
         <a class="tile" href="products/#filing-cabinets"><img src="../img/p/filing-cabinet-drawers-walnut-white-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>文件高櫃</b><span>結合門片收納與開放展示層架的辦公高櫃。</span></span></a>
@@ -565,7 +571,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
         <a class="tile" href="products/#credenzas"><img src="../img/credenza.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>辦公矮櫃與推拉門櫃</b><span>附門片、抽屜或推拉門的低矮收納，適合辦公室與會議室。</span></span></a>
         <a class="tile" href="products/#standing-desks"><img src="../img/standing-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>電動升降桌</b><span>雙馬達升降桌，搭配 MDF 桌板。</span></span></a>
         <a class="tile" href="products/#training-desks"><img src="../img/collaborative-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>白板桌與培訓桌</b><span>可移動、可傾斜、可拼接的桌子，適合教室與討論空間。</span></span></a>
-        <a class="tile" href="products/#classroom-storage"><svg class="cubby" viewBox="0 0 240 160" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true"><rect x="40" y="26" width="160" height="104" rx="4"/><path d="M40 78h160M93 26v104M147 26v104M56 130v10M184 130v10"/></svg><span class="tile-t"><b>教室收納與訂製板件</b><span>置物格櫃、收納推車、衣帽櫃與書架，依您的圖面生產。</span></span></a>
+        <a class="tile" href="products/#classroom-storage"><img src="../img/panel-board-loader.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>教室收納與訂製板件</b><span>置物格櫃、收納推車、衣帽櫃與書架，依您的圖面生產。</span></span></a>
       </div>
       <p class="tiles-all"><a class="btn" href="products/">查看全部產品</a></p>
     </div>

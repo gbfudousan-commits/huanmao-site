@@ -26,15 +26,13 @@ UI = {
  'details': ('View photos', '查看圖片', '写真を見る', 'Xem ảnh'),
  'quote': ('Request a quote', '索取報價', '見積もり依頼', 'Yêu cầu báo giá'),
  'colours': ('Colours', '顏色', 'カラー', 'Màu sắc'),
- 'size': ('Size', '尺寸', 'サイズ', 'Kích thước'),
- 'ask_size': ('On request', '請洽詢', 'お問い合わせください', 'Vui lòng liên hệ'),
  'close': ('Close', '關閉', '閉じる', 'Đóng'),
  'photo': ('Photo', '圖片', '写真', 'Ảnh'),
  'render': ('product rendering', '產品示意圖', '製品イメージ', 'ảnh minh họa sản phẩm'),
- 'img_note': ('The console, office credenza and sliding-door cabinet photos show products made in our factory. All other images are product renderings.',
-              '矮櫃與餐邊櫃、辦公邊櫃及推拉門櫃為本廠實拍照片，其餘圖片為產品示意圖。',
-              'コンソール、オフィス用サイドキャビネット、引き戸キャビネットは当社工場で製造した製品の写真です。その他の画像は製品イメージです。',
-              'Ảnh tủ console, tủ văn phòng và tủ cửa lùa là ảnh chụp sản phẩm do nhà máy chúng tôi sản xuất. Các hình khác là ảnh minh họa sản phẩm.'),
+ 'img_note': ('The console, office credenza and sliding-door cabinet photos show products made in our factory. All other furniture images are product renderings.',
+              '矮櫃與餐邊櫃、辦公邊櫃及推拉門櫃為本廠實拍照片，其餘家具圖片為產品示意圖。',
+              'コンソール、オフィス用サイドキャビネット、引き戸キャビネットは当社工場で製造した製品の写真です。その他の家具の画像は製品イメージです。',
+              'Ảnh tủ console, tủ văn phòng và tủ cửa lùa là ảnh chụp sản phẩm do nhà máy chúng tôi sản xuất. Các hình đồ nội thất khác là ảnh minh họa sản phẩm.'),
  'home': ('Home', '首頁', 'ホーム', 'Trang chủ'),
  'products': ('Products', '產品', '製品', 'Sản phẩm'),
  'prefill': ('I am interested in: ', '我想詢問的產品：', 'お問い合わせの製品：', 'Tôi quan tâm đến sản phẩm: '),
@@ -51,7 +49,7 @@ UI = {
           '選擇產品類別，或用名稱、顏色、功能搜尋。我們是 OEM/ODM 工廠，也可以依您的圖面生產。',
           'カテゴリーを選ぶか、名称・色・機能で検索してください。OEM/ODM工場として、お客様の図面どおりの製作も承ります。',
           'Chọn nhóm sản phẩm hoặc tìm theo tên, màu hay tính năng. Là nhà máy OEM/ODM, chúng tôi cũng sản xuất theo bản vẽ của bạn.'),
- 'home_lede': ('Choose a category to see the products, colours and sizes.', '選擇類別，查看產品、顏色與尺寸。', 'カテゴリーを選んで、製品・カラー・サイズをご覧ください。', 'Chọn nhóm để xem sản phẩm, màu sắc và kích thước.'),
+ 'home_lede': ('Choose a category to see the products.', '選擇類別，查看產品與照片。', 'カテゴリーを選んで、製品と写真をご覧ください。', 'Chọn nhóm để xem sản phẩm và hình ảnh.'),
  'view_all': ('View all products', '查看全部產品', 'すべての製品を見る', 'Xem tất cả sản phẩm'),
 }
 
@@ -85,7 +83,7 @@ CATS = [
  {'id': 'training-desks', 'img': 'img/collaborative-desk.jpg',
   'name': ('Whiteboard &amp; training desks', '白板桌與培訓桌', 'ホワイトボードデスク・研修用デスク', 'Bàn bảng trắng &amp; bàn đào tạo'),
   'desc': ('Mobile, tilting and modular desks for classrooms and team rooms.', '可移動、可傾斜、可拼接的桌子，適合教室與討論空間。', '教室やチームスペース向けの、移動・チルト・連結ができるデスク。', 'Bàn di động, nghiêng và ghép module cho lớp học và phòng làm việc nhóm.')},
- {'id': 'classroom-storage', 'img': None,
+ {'id': 'classroom-storage', 'img': 'img/panel-board-loader.jpg',
   'name': ('Classroom storage &amp; custom parts', '教室收納與訂製板件', '教室用収納・特注部材', 'Tủ kệ lớp học &amp; chi tiết đặt làm'),
   'desc': ('Cubby units, carts, lockers and book displays, built to your drawings.', '置物格櫃、收納推車、衣帽櫃與書架，依您的圖面生產。', '小分け棚、ワゴン、ロッカー、ブックディスプレイを図面どおりに製作。', 'Kệ ô, xe đẩy, tủ để đồ và kệ sách, sản xuất theo bản vẽ của bạn.')},
 ]
@@ -103,12 +101,12 @@ PRODUCTS = [
  {'id': 'filing-cabinet-base-doors', 'cat': 'filing-cabinets', 'colours': TALL, 'n': 3,
   'name': ('Filing cabinet with base cupboards', '下櫃式文件高櫃', '下段扉付き書庫', 'Tủ hồ sơ có ngăn cánh phía dưới'),
   'desc': ('One full-height door, open shelves above and four cupboard doors below. Bevelled door edges replace handles, and the cabinet stands on feet.', '一扇通高門，上方開放層架，下方四扇門片櫃。門片斜邊設計取代把手，底部附櫃腳。', '全高の片開き扉、上部オープン棚、下部4枚扉収納。扉の面取りエッジで開けるハンドルレス仕様、脚付きです。', 'Một cánh cao suốt, kệ mở phía trên và bốn cánh tủ phía dưới. Cạnh cánh vát thay cho tay nắm, tủ có chân.')},
- {'id': 'side-cabinet-low', 'cat': 'side-cabinets', 'colours': FIVE, 'n': 6, 'size': 'W 960 × D 400 × H 800 mm',
+ {'id': 'side-cabinet-low', 'cat': 'side-cabinets', 'colours': FIVE, 'n': 6,
   'name': ('Low side cabinet with two drawers', '雙抽開架邊櫃', '2段引き出し付きサイドキャビネット', 'Tủ cạnh thấp hai ngăn kéo'),
   'desc': ('Two drawers with bevelled fronts beside two open compartments. A raised back panel with rounded corners keeps items on the top.', '左側兩個斜切面抽屜，右側兩格開放收納；加高圓角背板可防止桌面物品掉落。', '面取り前板の引き出し2段とオープン収納2段。角を丸めた立ち上がり背板が天板の物の落下を防ぎます。', 'Hai ngăn kéo mặt vát bên cạnh hai ngăn mở. Tấm lưng cao bo góc giữ đồ trên mặt tủ không bị rơi.')},
- {'id': 'side-cabinet-narrow', 'cat': 'side-cabinets', 'colours': FIVE, 'n': 3, 'size': 'W 480 × D 400 × H 900 mm',
+ {'id': 'side-cabinet-narrow', 'cat': 'side-cabinets', 'colours': FIVE, 'n': 3,
   'name': ('Narrow side cabinet with display shelves', '窄型層架邊櫃', 'スリムサイドキャビネット（飾り棚付き）', 'Tủ cạnh hẹp có kệ trưng bày'),
-  'desc': ('Two drawers below and rounded open shelves above, only 480 mm wide for corners and small rooms.', '下方兩個抽屜，上方圓角開放層架，寬度僅 480 mm，適合角落與小空間。', '下段に引き出し2段、上段に角丸のオープン棚。幅480 mmで、コーナーや小さな部屋に収まります。', 'Hai ngăn kéo phía dưới, kệ mở bo góc phía trên, chỉ rộng 480 mm, hợp với góc phòng và không gian nhỏ.')},
+  'desc': ('Two drawers below and rounded open shelves above, in a slim shape for corners and small rooms.', '下方兩個抽屜，上方圓角開放層架，櫃身窄，適合角落與小空間。', '下段に引き出し2段、上段に角丸のオープン棚。スリムなので、コーナーや小さな部屋に収まります。', 'Hai ngăn kéo phía dưới, kệ mở bo góc phía trên, dáng hẹp, hợp với góc phòng và không gian nhỏ.')},
  {'id': 'side-table', 'cat': 'side-cabinets', 'row': 'Side tables', 'img': 'img/side-table.jpg', 'wh': (1164, 780), 'alt': 'Walnut-woodgrain triangle side table'},
  {'id': 'console', 'cat': 'credenzas', 'row': 'Consoles &amp; sideboards', 'img': 'img/console.jpg', 'wh': (1200, 1200), 'alt': 'Oak woodgrain console cabinet'},
  {'id': 'office-credenza', 'cat': 'credenzas', 'row': 'Office credenzas', 'img': 'img/credenza.jpg', 'wh': (1600, 1200), 'alt': 'Office credenza with drawer'},
@@ -121,8 +119,6 @@ PRODUCTS = [
  {'id': 'collaborative-desk', 'cat': 'training-desks', 'row': 'Mobile collaborative &amp; training desks', 'img': 'img/collaborative-desk.jpg', 'wh': (1492, 1052), 'alt': 'Sage-green capsule-shaped'},
  {'id': 'modular-whiteboard-desk', 'cat': 'training-desks', 'row': 'Modular whiteboard desks', 'img': 'img/modular-whiteboard-desks.jpg', 'wh': (1492, 992), 'alt': 'Four white curved whiteboard desks'},
 ]
-CUBBY = ('<svg class="cubby" viewBox="0 0 240 160" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true">'
-         '<rect x="40" y="26" width="160" height="104" rx="4"/><path d="M40 78h160M93 26v104M147 26v104M56 130v10M184 130v10"/></svg>')
 
 
 def jpeg_size(src):
@@ -156,7 +152,7 @@ class Catalogue:
         raise SystemExit('products.py: no i18n row starts with ' + start)
 
     def _item(self, p):
-        d = {'id': p['id'], 'cat': p['cat'], 'colours': [], 'size': p.get('size', '')}
+        d = {'id': p['id'], 'cat': p['cat'], 'colours': []}
         if 'row' in p:
             h3, desc = self._row(f'<h3>{p["row"]}</h3><p>')[4:-4].split('</h3><p>')
             d.update(name=h3, desc=desc, img=p['img'], wh=p['wh'], alt=self._row('alt="' + p['alt'])[5:-1])
@@ -187,7 +183,7 @@ class Catalogue:
     def tiles(self, base):
         out = []
         for c in CATS:
-            pic = (f'<img src="{c["img"]}" width="1200" height="900" loading="lazy" decoding="async" alt="">' if c['img'] else CUBBY)
+            pic = f'<img src="{c["img"]}" width="1200" height="900" loading="lazy" decoding="async" alt="">'
             out.append(f'<a class="tile" href="{base}#{c["id"]}">{pic}<span class="tile-t"><b>{c["name"][self.i]}</b><span>{c["desc"][self.i]}</span></span></a>')
         return '\n        '.join(out)
 
@@ -208,15 +204,14 @@ class Catalogue:
         cat = next(c for c in CATS if c['id'] == d['cat'])
         en = next(p for p in PRODUCTS if p['id'] == d['id'])
         words = ' '.join([d['name'], d['desc'], cat['name'][self.i], cat['name'][0], en.get('name', (en.get('row'),))[0],
-                          d['size'], *(c['name'] for c in d['colours'])]).replace('&amp;', '&').lower()
+                          *(c['name'] for c in d['colours'])]).replace('&amp;', '&').lower()
         img = f'<img src="{d["img"]}" width="{d["wh"][0]}" height="{d["wh"][1]}" loading="lazy" decoding="async" alt="{d["alt"]}">'
         quote = f'<a class="btn ghost sm" href="{home}?product={d["id"]}#contact">{self.ui("quote")}</a>'
         extra = act = ''
         if d['colours']:
             img = f'<button type="button" class="zoom" aria-label="{self.ui("details")}: {d["name"]}">{img}</button>'
-            sw = ''.join(f'<button type="button" class="swatch" style="--a:{c["a"]};--b:{c["b"]}" data-c="{i}" title="{c["name"]}" aria-label="{c["name"]}" aria-pressed="{"true" if i == 0 else "false"}"></button>' for i, c in enumerate(d['colours']))
-            extra = (f'<div class="sws" role="group" aria-label="{self.ui("colours")}">{sw}<span class="swn">{d["colours"][0]["name"]}</span></div>'
-                     f'<p class="dim">{self.ui("size")}: {d["size"] or self.ui("ask_size")}</p>')
+            sw = ''.join(f'<button type="button" class="swatch" style="--a:{c["a"]};--b:{c["b"]}" data-c="{i}" aria-label="{c["name"]}" aria-pressed="{"true" if i == 0 else "false"}"></button>' for i, c in enumerate(d['colours']))
+            extra = (f'<div class="sws" role="group" aria-label="{self.ui("colours")}">{sw}</div>')
             act = f'<button type="button" class="btn sm more">{self.ui("details")}</button>'
         return (f'<article class="pcard" id="{d["id"]}" data-q="{escape(words)}">{img}<div class="pbody"><h3>{d["name"]}</h3><p>{d["desc"]}</p>'
                 f'{extra}<div class="pact">{act}{quote}</div></div></article>')
@@ -229,7 +224,9 @@ class Catalogue:
                 also = self._row('<b>We also make</b>').split('<span>')[1].replace('</span>', '')
                 chips = ''.join(f'<li>{x}</li>' for x in also.split(' · '))
                 words = escape((also + ' ' + c['name'][self.i] + ' ' + c['name'][0]).replace('&amp;', '&').lower())
-                cards = (f'\n            <div class="pcard custom" data-q="{words}">{CUBBY}<div class="pbody"><ul class="chips">{chips}</ul>'
+                alt = self._row('alt="Stacked particleboard sheets')
+                pic = f'<img src="{c["img"]}" width="1600" height="900" loading="lazy" decoding="async" {alt}>'
+                cards = (f'\n            <div class="pcard custom" data-q="{words}">{pic}<div class="pbody"><ul class="chips">{chips}</ul>'
                          f'<div class="pact"><a class="btn sm" href="{home}#contact">{self._row("Ask about your product")}</a></div></div></div>')
             out.append(f'<section class="pcat" id="{c["id"]}"><h2>{c["name"][self.i]}</h2><p class="lede">{c["desc"][self.i]}</p>\n          <div class="pgrid">{cards}\n          </div></section>')
         return '\n        '.join(out)

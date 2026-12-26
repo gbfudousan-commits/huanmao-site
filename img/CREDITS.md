@@ -19,3 +19,8 @@ manufacturer images, not photos taken in the Huan Mao factory.
 
 Files in `p/` are product renderings from the two PDFs the owner supplied on 2026-12-26 (tall filing cabinets, side cabinets).
 The supplier logo was a separate layer in the PDFs and is not in these files. Scenes showing a laptop brand logo were left out.
+
+# Panel processing photos
+
+`panel-processing-line.jpg`, `panel-board-loader.jpg` and `panel-edge-line.jpg` come from the "板材加工" section of the owner's
+other site, topperformance-vn.com, at the owner's request (2026-12-26).

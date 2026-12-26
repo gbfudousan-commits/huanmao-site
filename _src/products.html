@@ -49,7 +49,6 @@
       <h2 id="v-name"></h2>
       <p id="v-desc"></p>
       <div class="sws" id="v-sws" role="group" aria-label="{{t:colours}}"></div>
-      <p class="dim" id="v-dim"></p>
       <div class="thumbs" id="v-thumbs"></div>
       <div class="pact"><a class="btn sm" id="v-quote" href="#">{{t:quote}}</a></div>
     </div>
@@ -109,12 +108,12 @@
   function setCard(card,i){
     var c=data[card.id][i],im=card.querySelector('img');
     im.src=c.p[0][0];im.alt=c.alt;card.dataset.c=i;
-    press(all('.swatch',card),i);card.querySelector('.swn').textContent=c.n;
+    press(all('.swatch',card),i);
   }
   function photo(c,k){vi.src=c.p[k][0];vi.width=c.p[k][1];vi.height=c.p[k][2];vi.alt=c.alt;press(all('button',$('v-thumbs')),k);}
   function colour(i){
     var c=data[open.id][i],box=$('v-thumbs');setCard(open,i);
-    press(all('.swatch',$('v-sws')),i);$('v-sws').querySelector('.swn').textContent=c.n;
+    press(all('.swatch',$('v-sws')),i);
     box.textContent='';
     c.p.forEach(function(p,k){
       var b=document.createElement('button'),im=new Image();b.type='button';b.setAttribute('aria-label','{{t:photo}} '+(k+1));
@@ -126,7 +125,6 @@
     open=card;
     $('v-name').textContent=card.querySelector('h3').textContent;
     $('v-desc').textContent=card.querySelector('.pbody p').textContent;
-    $('v-dim').textContent=card.querySelector('.dim').textContent;
     $('v-quote').href=card.querySelector('.pact a').getAttribute('href');
     $('v-sws').innerHTML=card.querySelector('.sws').innerHTML;
     all('.swatch',$('v-sws')).forEach(function(b,i){b.onclick=function(){colour(i);};});

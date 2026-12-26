@@ -6,7 +6,7 @@ Live at https://huanmao.co (public since 2026-11-30). Owner: Channing (prefers T
 
 ## How the site is built
 - Edit **only** the files in `_src/`: `template.html` (English master), `i18n.py` (en / zh-Hant / ja / vi table) and the product files below.
-- Products live in `_src/products.py` (categories, names, descriptions, colours, sizes, all four languages). It feeds the
+- Products live in `_src/products.py` (categories, names, descriptions, colours, all four languages). It feeds the
   header product menu, the home category tiles and the products page (`/products/`, `/zh/products/`, …; shell in
   `_src/products.html`). To add a product, add an entry there and photos as `img/p/<id>-<colour>-<n>.jpg`.
 - Then run `python3 _src/build.py`. It writes `index.html`, `zh/`, `ja/`, `vi/`, `robots.txt`,
@@ -27,6 +27,7 @@ Products (owner, 2026-11-26, from the exhibition catalogue): besides classroom/o
 standing desk with drawer, tilting whiteboard desks, mobile collaborative/training desks, modular whiteboard desks, sliding-door
 cabinets, side tables and custom credenzas/benches; since 2026-12-26 also four tall filing cabinets and two side cabinets (owner's PDFs). Their images are product renderings (labelled so). Never show the
 catalogue company name, logo or TP-TZ model codes.
+Do not write sizes or colour names on the filing cabinets and side cabinets; photos are enough (owner, 2026-12-26).
 Do not invent capacities, MOQ, lead times, certifications, machine counts or customer names.
 Red dashed `.note` boxes mark items waiting for the owner; leave them until he answers.
 
