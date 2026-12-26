@@ -34,6 +34,8 @@ UI = {
               'コンソール、オフィス用サイドキャビネット、引き戸キャビネットは当社工場で製造した製品の写真です。その他の家具の画像は製品イメージです。',
               'Ảnh tủ console, tủ văn phòng và tủ cửa lùa là ảnh chụp sản phẩm do nhà máy chúng tôi sản xuất. Các hình đồ nội thất khác là ảnh minh họa sản phẩm.'),
  'home': ('Home', '首頁', 'ホーム', 'Trang chủ'),
+ 'locale': ('en_US', 'zh_TW', 'ja_JP', 'vi_VN'),
+ 'locale_alt': ('<meta property="og:locale:alternate" content="zh_TW"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="vi_VN">', '<meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="vi_VN">', '<meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="zh_TW"><meta property="og:locale:alternate" content="vi_VN">', '<meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="zh_TW"><meta property="og:locale:alternate" content="ja_JP">'),
  'products': ('Products', '產品', '製品', 'Sản phẩm'),
  'prefill': ('I am interested in: ', '我想詢問的產品：', 'お問い合わせの製品：', 'Tôi quan tâm đến sản phẩm: '),
  'title': ('Office Cabinets, Desks &amp; Storage Furniture | Huan Mao International, Vietnam',
