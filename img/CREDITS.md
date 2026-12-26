@@ -14,3 +14,8 @@ Files named `nx-*.jpg` are product photos/renders from Nanxing Machinery (南興
 equipment parameter list and catalogue the owner supplied. The owner confirmed on 2026-11-08 that Nanxing
 gave permission to use them. They show the machine models listed in the owner's equipment list, but are
 manufacturer images, not photos taken in the Huan Mao factory.
+
+# Filing cabinet and side cabinet images
+
+Files in `p/` are product renderings from the two PDFs the owner supplied on 2026-12-26 (tall filing cabinets, side cabinets).
+The supplier logo was a separate layer in the PDFs and is not in these files. Scenes showing a laptop brand logo were left out.

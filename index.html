@@ -69,6 +69,8 @@
     "itemListElement": [
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Classroom and daycare storage furniture", "description": "Cubby units, mobile carts on casters, coat lockers, book displays and lockable storage cabinets."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Consoles and sideboards", "description": "Two-door consoles with open centre shelving."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tall filing cabinets", "description": "Office cabinets that combine full-height doors, drawers or cupboards with open shelves."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Side cabinets", "description": "Compact two-drawer cabinets, 960 or 480 mm wide, with open shelves."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Office credenzas", "description": "Drawer, locking door and adjustable shelf in one unit."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sliding-door cabinets", "description": "Low storage with aluminium track and cable cut-outs."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Electric standing desks", "description": "Dual-motor height-adjustable desks with MDF tops from 1200 × 600 to 1800 × 800 mm."}},
@@ -102,7 +104,7 @@
   "mainEntity": [
     {"@type": "Question", "name": "Where is Huan Mao International's factory?", "acceptedAnswer": {"@type": "Answer", "text": "Huan Mao International's factory is at Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, in northern Vietnam, close to the port of Hai Phong."}},
     {"@type": "Question", "name": "Is Huan Mao International a factory or a trading company?", "acceptedAnswer": {"@type": "Answer", "text": "Huan Mao International is a manufacturer, not a trading company, with its own factory in Ke Sat Commune, Hai Phong City, Vietnam. Our team of about 100 people cuts, edge-bands, drills and packs melamine-faced particleboard and MDF parts there, mostly on Nanxing Machinery CNC equipment."}},
-    {"@type": "Question", "name": "What does Huan Mao International manufacture?", "acceptedAnswer": {"@type": "Answer", "text": "Huan Mao International manufactures wood panel furniture from melamine-faced particleboard and MDF at its factory in Hai Phong, Vietnam: classroom cubby storage, mobile storage carts, coat lockers, book displays, storage cabinets, office credenzas, consoles, sliding-door cabinets, electric standing desks, collaborative, training and whiteboard desks, side tables, standing-desk tops, and custom credenzas and bench storage built to customer designs, packed flat with hardware kits."}},
+    {"@type": "Question", "name": "What does Huan Mao International manufacture?", "acceptedAnswer": {"@type": "Answer", "text": "Huan Mao International manufactures wood panel furniture from melamine-faced particleboard and MDF at its factory in Hai Phong, Vietnam: classroom cubby storage, mobile storage carts, coat lockers, book displays, storage cabinets, tall filing cabinets, side cabinets, office credenzas, consoles, sliding-door cabinets, electric standing desks, collaborative, training and whiteboard desks, side tables, standing-desk tops, and custom credenzas and bench storage built to customer designs, packed flat with hardware kits."}},
     {"@type": "Question", "name": "What board materials and finishes do you use?", "acceptedAnswer": {"@type": "Answer", "text": "Huan Mao International uses melamine-faced particleboard and MDF from 9 to 18 mm thick at its factory in Hai Phong, Vietnam, with two-side melamine faces in white, solid colours, maple and oak woodgrains, colour-matched PVC edge banding, and cam locks, dowels, insert nuts and shelf pins for assembly."}},
     {"@type": "Question", "name": "Do you offer OEM and ODM?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Huan Mao International is an OEM and ODM manufacturer of wood panel furniture in Hai Phong, Vietnam. Most of our work is OEM, built to the customer's drawings and bill of materials. We also propose our own designs (ODM) for customers who want a ready-developed product range."}},
     {"@type": "Question", "name": "Which markets do you supply?", "acceptedAnswer": {"@type": "Answer", "text": "Huan Mao International's main market is the United States, where it supplies established furniture brands in the education and office furniture markets. Products are packed flat as ready-to-assemble (RTA) kits and shipped in containers from Hai Phong, Vietnam."}},
@@ -192,7 +194,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:co
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:.95rem;padding:12px 22px;border-radius:8px;border:0;cursor:pointer;font-family:var(--body);box-shadow:0 4px 14px color-mix(in srgb,var(--accent) 28%,transparent);transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.07);transform:translateY(-1px)}
 .btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:none}
-@media (max-width:860px){.nav>nav{display:none}.nav .btn{margin-left:auto}}
+@media (max-width:1020px){.nav>nav{display:none}.nav .btn{margin-left:auto}}
 
 /* hero: full-bleed photo with dark overlay */
 .hero{position:relative;overflow:hidden;background:#151A21;color:#fff;isolation:isolate}
@@ -265,22 +267,88 @@ section.alt{background:var(--alt)}
 .sheet-legend span{display:inline-flex;align-items:center;gap:6px}
 .sw{width:14px;height:10px;display:inline-block;border-radius:1px}
 
-/* products */
-.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
-.prod{margin:0;display:grid;gap:0;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
-.prod img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--maple)}
-.prod figcaption{display:grid;gap:4px;padding:16px 18px 20px}
-.prod p{color:var(--muted);font-size:.9rem}
-.prod.big{grid-column:span 2}
-.prod.big img{aspect-ratio:16/9}
-.also{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--surface);align-self:start;display:grid;gap:8px;color:var(--muted);font-size:.95rem;box-shadow:var(--shadow)}
-.also b{color:var(--ink);font:700 1.15rem/1.2 var(--display)}
-.prods > .also{grid-column:1/-1}
-.sub-head{margin-top:64px}
-.sub-head h3{font:700 clamp(1.4rem,2.4vw,1.8rem)/1.2 var(--display);color:var(--ink)}
-.prods.desks > .prod:nth-child(2) img{aspect-ratio:4/3}
-@media (max-width:980px){.prods{grid-template-columns:1fr 1fr}.prod.big{grid-column:1/-1}.prod.big img{aspect-ratio:4/3}}
-@media (max-width:480px){.prods{grid-template-columns:1fr}}
+/* product menu, category tiles, products page */
+[hidden]{display:none!important}
+.nav .has-menu{position:relative}
+.nav .has-menu>a::after{content:"";display:inline-block;width:.4em;height:.4em;margin-left:.45em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-.2em) rotate(45deg)}
+.nav ul.drop{position:absolute;top:100%;left:-18px;display:grid;gap:2px;min-width:17rem;padding:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(16,24,40,.16);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
+.nav .drop::before{content:"";position:absolute;inset:-14px 0 100%}
+.nav .has-menu:hover .drop,.nav .has-menu:focus-within .drop{visibility:visible;opacity:1}
+.nav .drop a{display:block;padding:9px 12px;border-radius:8px}
+.nav .drop a:hover,.nav .drop a:focus-visible{background:var(--accent-soft)}
+.mnav{display:none}
+.mnav summary{list-style:none;cursor:pointer;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav nav{position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow:auto;padding:18px clamp(16px,4vw,80px) 24px;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 18px 32px rgba(16,24,40,.16)}
+.mnav b{font:700 1.05rem/1.2 var(--display)}
+.mnav nav ul{display:grid;gap:0;margin-top:8px}
+.mnav nav a{display:block;padding:11px 0;border-bottom:1px solid var(--line)}
+.mnav nav .secs{margin-top:20px;grid-template-columns:1fr 1fr;column-gap:20px}
+@media (max-width:1020px){.mnav{display:block}.nav{gap:10px}}
+@media (max-width:400px){.nav .btn{white-space:nowrap;padding:12px 14px;font-size:.88rem}}
+@media (max-width:350px){.brand small{display:none}.brand b{font-size:.9rem}.nav .btn{padding:12px 10px;font-size:.8rem}}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tile{display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);text-decoration:none}
+.tile>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.tile-t{display:grid;gap:4px;padding:16px 18px 20px;color:var(--muted);font-size:.9rem}
+.tile b{font:700 1.12rem/1.3 var(--display);color:var(--ink)}
+.tile:hover b{color:var(--accent-text)}
+.cubby{display:block;width:100%;aspect-ratio:3/2;padding:6%;background:var(--accent-soft);color:var(--accent)}
+.tiles-all{margin-top:32px;text-align:center}
+@media (max-width:980px){.tiles{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.tiles{gap:12px}.tile-t{padding:12px 12px 14px}.tile-t>span{display:none}.tile b{font-size:.95rem}}
+.cat-head{padding-block:48px 28px}
+.cat-head .wrap{display:grid;gap:12px}
+.cat-head h1{font-size:clamp(1.8rem,3vw,2.8rem)}
+.cat-main{display:grid;grid-template-columns:17.5rem minmax(0,1fr);gap:40px;align-items:start;padding-bottom:88px}
+.side{position:sticky;top:120px;display:grid;gap:14px;max-height:calc(100vh - 140px);overflow:auto;padding:2px}
+.side ul{list-style:none;margin:0;padding:0}
+.side a{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:8px;text-decoration:none;font-size:.94rem;font-weight:500;line-height:1.35}
+.side i{font-style:normal;color:var(--muted);font-weight:400}
+.side a:hover{background:var(--alt)}
+.side a[aria-current]{background:var(--accent-soft);color:var(--accent-text);font-weight:600}
+.side ul ul{margin:2px 0 8px 12px;border-left:1px solid var(--line);padding-left:6px}
+.side ul ul a{font-size:.86rem;font-weight:400;color:var(--muted);padding-block:6px}
+.js .side li>ul{display:none}.js .side a[aria-current]+ul{display:block}
+.pickers{display:none;gap:12px}
+.stat{color:var(--muted);font-size:.88rem;margin-bottom:16px}
+.pcat{padding-block:0 56px;scroll-margin-top:6px}
+.pcat h2{font-size:clamp(1.35rem,2vw,1.8rem)}
+.pcat .lede{font-size:1rem;margin:6px 0 20px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18.5rem),1fr));gap:22px}
+.pcard{display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.pcard.hit{outline:2px solid var(--accent);outline-offset:3px}
+.pcard img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--alt)}
+#side-cabinet-narrow img{object-position:50% 66%}
+.pcard .zoom{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}
+.pbody{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
+.pbody p{color:var(--muted);font-size:.9rem}
+.pbody .dim{color:var(--ink);font-size:.86rem}
+.sws{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:4px}
+.swatch{width:28px;height:28px;padding:0;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--muted);background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);cursor:pointer}
+.swatch[aria-pressed="true"]{box-shadow:0 0 0 2px var(--accent)}
+.swn{font-size:.84rem;color:var(--muted)}
+.pact{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.btn.sm{padding:9px 15px;font-size:.88rem}
+.custom .cubby{aspect-ratio:4/3}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.chips li{font-size:.86rem;padding:5px 10px;border-radius:6px;background:var(--alt)}
+.viewer{width:min(1080px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:14px;background:var(--surface);color:var(--ink);overflow:auto}
+.viewer::backdrop{background:rgba(10,13,18,.72)}
+.vin{display:grid;grid-template-columns:minmax(0,1fr) 18rem;gap:0}
+.stage{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff}
+.vside{display:flex;flex-direction:column;gap:14px;padding:22px}
+.vside h2{font-size:1.25rem;padding-right:44px}
+.vside p{color:var(--muted);font-size:.92rem}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.thumbs button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:#fff;cursor:pointer}
+.thumbs button[aria-pressed="true"]{border-color:var(--accent)}
+.thumbs img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.vclose{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer}
+@media (max-width:980px){.cat-main{grid-template-columns:minmax(0,1fr);gap:20px}.side{position:static;max-height:none;overflow:visible}.js .side>nav{display:none}.pickers{display:grid;grid-template-columns:1fr 1fr}}
+@media (min-width:981px){.pickers{display:grid}.pickers .pick{display:none}}
+@media (max-width:560px){.pickers{grid-template-columns:1fr}}
+@media (max-width:760px){.vin{grid-template-columns:minmax(0,1fr)}.thumbs{grid-template-columns:repeat(6,1fr)}}
 
 /* OEM / ODM */
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:52px}
@@ -368,12 +436,21 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
     <nav aria-label="Page sections"><ul>
       <li><a href="#capabilities">Capabilities</a></li>
       <li><a href="#equipment">Equipment</a></li>
-      <li><a href="#products">Products</a></li>
+      <li class="has-menu"><a href="products/">Products</a><ul class="drop"><li><a href="products/#all">All products</a></li><li><a href="products/#filing-cabinets">Tall filing cabinets</a></li><li><a href="products/#side-cabinets">Side cabinets &amp; side tables</a></li><li><a href="products/#credenzas">Credenzas &amp; sliding-door cabinets</a></li><li><a href="products/#standing-desks">Electric standing desks</a></li><li><a href="products/#training-desks">Whiteboard &amp; training desks</a></li><li><a href="products/#classroom-storage">Classroom storage &amp; custom parts</a></li></ul></li>
       <li><a href="#oem-odm">OEM &amp; ODM</a></li>
       <li><a href="#factory">Factory</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul></nav>
     <a class="btn" href="#contact">Request a quote</a>
+    <details class="mnav"><summary aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <nav aria-label="Menu"><b>Products</b><ul><li><a href="products/#all">All products</a></li><li><a href="products/#filing-cabinets">Tall filing cabinets</a></li><li><a href="products/#side-cabinets">Side cabinets &amp; side tables</a></li><li><a href="products/#credenzas">Credenzas &amp; sliding-door cabinets</a></li><li><a href="products/#standing-desks">Electric standing desks</a></li><li><a href="products/#training-desks">Whiteboard &amp; training desks</a></li><li><a href="products/#classroom-storage">Classroom storage &amp; custom parts</a></li></ul><ul class="secs">
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#equipment">Equipment</a></li>
+        <li><a href="#oem-odm">OEM &amp; ODM</a></li>
+        <li><a href="#factory">Factory</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul></nav>
+    </details>
   </div>
 </header>
 
@@ -479,28 +556,17 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
       <div class="sec-head">
         <span class="eyebrow">Product range</span>
         <h2>Classroom and office storage furniture and desks made in Vietnam</h2>
-        <p class="lede">Built in maple, oak and solid-colour melamine, on fixed bases or locking casters. All three photographed products below were made in our factory.</p>
+        <p class="lede">Choose a category to see the products, colours and sizes.</p>
       </div>
-      <div class="prods">
-        <figure class="prod"><img src="img/console.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="Oak woodgrain console cabinet with two doors and open shelves, made at our factory in Hai Phong, Vietnam"><figcaption><h3>Consoles &amp; sideboards</h3><p>Two-door consoles with open centre shelving.</p></figcaption></figure>
-        <figure class="prod"><img src="img/credenza.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Office credenza with drawer, lockable door and adjustable shelf, made at our factory in Hai Phong, Vietnam"><figcaption><h3>Office credenzas</h3><p>Drawer, locking door and adjustable shelf in one unit.</p></figcaption></figure>
-        <figure class="prod"><img src="img/sliding-cabinet.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Low cabinet with a sliding door on an aluminium track, made at our factory in Hai Phong, Vietnam"><figcaption><h3>Sliding-door cabinets</h3><p>Low storage with aluminium track and cable cut-outs.</p></figcaption></figure>
-        <div class="also"><b>We also make</b><span>Classroom cubby units · mobile storage carts · lockable storage cabinets · coat lockers · book displays · open shelving · desks with hutches · standing-desk tops · custom panel parts to your drawing</span><a class="btn ghost" href="#contact" style="justify-self:start;margin-top:6px">Ask about your product</a></div>
+      <div class="tiles">
+        <a class="tile" href="products/#filing-cabinets"><img src="img/p/filing-cabinet-drawers-walnut-white-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Tall filing cabinets</b><span>Tall office cabinets that combine closed storage with open display shelves.</span></span></a>
+        <a class="tile" href="products/#side-cabinets"><img src="img/p/side-cabinet-low-sage-1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Side cabinets &amp; side tables</b><span>Compact cabinets and tables for beside a desk, sofa or bed.</span></span></a>
+        <a class="tile" href="products/#credenzas"><img src="img/credenza.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Credenzas &amp; sliding-door cabinets</b><span>Low storage with doors, drawers or sliding fronts for offices and meeting rooms.</span></span></a>
+        <a class="tile" href="products/#standing-desks"><img src="img/standing-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Electric standing desks</b><span>Dual-motor height-adjustable desks with MDF tops.</span></span></a>
+        <a class="tile" href="products/#training-desks"><img src="img/collaborative-desk.jpg" width="1200" height="900" loading="lazy" decoding="async" alt=""><span class="tile-t"><b>Whiteboard &amp; training desks</b><span>Mobile, tilting and modular desks for classrooms and team rooms.</span></span></a>
+        <a class="tile" href="products/#classroom-storage"><svg class="cubby" viewBox="0 0 240 160" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true"><rect x="40" y="26" width="160" height="104" rx="4"/><path d="M40 78h160M93 26v104M147 26v104M56 130v10M184 130v10"/></svg><span class="tile-t"><b>Classroom storage &amp; custom parts</b><span>Cubby units, carts, lockers and book displays, built to your drawings.</span></span></a>
       </div>
-      <div class="sec-head sub-head">
-        <h3>Desks<span class="tp">,</span> tables and cabinets</h3>
-        <p class="lede">Electric standing desks, whiteboard, collaborative and training desks, side tables and cabinets, built around our MDF and melamine panels. Images in this group are product renderings.</p>
-      </div>
-      <div class="prods desks">
-        <figure class="prod big"><img src="img/standing-desk.jpg" width="1480" height="992" loading="lazy" decoding="async" alt="Electric standing desk with an oak-woodgrain MDF top on a black dual-motor frame (product rendering)"><figcaption><h3>Electric standing desks</h3><p>Dual-motor height-adjustable desks with anti-collision protection, on square, rectangular or round two- and three-stage columns. MDF tops from 1200 × 600 to 1800 × 800 mm in woodgrain and solid colours, rated 100 to 140 kg depending on the model.</p></figcaption></figure>
-        <figure class="prod"><img src="img/standing-desk-drawer.jpg" width="1492" height="942" loading="lazy" decoding="async" alt="Walnut-woodgrain standing desk with an open built-in drawer (product rendering)"><figcaption><h3>Standing desk with drawer</h3><p>Dual-motor desk with a built-in drawer and USB charging ports, rated to 140 kg.</p></figcaption></figure>
-        <figure class="prod"><img src="img/tilting-whiteboard-desk.jpg" width="1492" height="980" loading="lazy" decoding="async" alt="White whiteboard-top desk tilted for drafting, on lockable casters (product rendering)"><figcaption><h3>Tilting whiteboard desks</h3><p>Dual-motor desks with a dry-erase whiteboard top that tilts from 0° to 90°, on fixed feet or lockable casters.</p></figcaption></figure>
-        <figure class="prod"><img src="img/collaborative-desk.jpg" width="1492" height="1052" loading="lazy" decoding="async" alt="Sage-green capsule-shaped collaborative desk with a layered edge, on casters (product rendering)"><figcaption><h3>Mobile collaborative &amp; training desks</h3><p>25 mm MDF tops in rounded capsule shapes or flip-top versions, on carbon-steel frames with lockable brake casters.</p></figcaption></figure>
-        <figure class="prod"><img src="img/modular-whiteboard-desks.jpg" width="1492" height="992" loading="lazy" decoding="async" alt="Four white curved whiteboard desks on casters joined into a group (product rendering)"><figcaption><h3>Modular whiteboard desks</h3><p>Curved whiteboard tops that join into group layouts, with manual height adjustment from 552 to 857 mm and lockable casters.</p></figcaption></figure>
-        <figure class="prod"><img src="img/sliding-door-cabinets.jpg" width="1340" height="880" loading="lazy" decoding="async" alt="Three ash-woodgrain sliding-door cabinets in tall, medium and low heights (product rendering)"><figcaption><h3>Modular sliding-door cabinets</h3><p>Ash-woodgrain melamine cabinets with dual-track sliding doors and 45° mitred frames, 1190 × 400 mm in 1200, 800 and 600 mm heights.</p></figcaption></figure>
-        <figure class="prod"><img src="img/side-table.jpg" width="1164" height="780" loading="lazy" decoding="async" alt="Walnut-woodgrain triangle side table on black hairpin legs (product rendering)"><figcaption><h3>Side tables</h3><p>Triangle side table with a 25 mm walnut-grain top on steel hairpin legs, 555 × 555 × 390 mm.</p></figcaption></figure>
-        <figure class="prod"><img src="img/custom-credenzas.jpg" width="785" height="588" loading="lazy" decoding="async" alt="Light-oak credenza with drawer and open shelves, and a sliding-door storage bench with a cushion top (product rendering)"><figcaption><h3>Custom credenzas &amp; bench storage</h3><p>Built to customer designs: credenzas with drawers, lockable doors and cable ports, and sliding-door benches with cushion tops.</p></figcaption></figure>
-      </div>
+      <p class="tiles-all"><a class="btn" href="products/">View all products</a></p>
     </div>
   </section>
 
@@ -558,7 +624,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
       <div class="faq">
         <details open><summary>Where is Huan Mao International's factory?</summary><p>Huan Mao International's factory is at Quan Goi Quarter, Thuong Khuong Hamlet, Ke Sat Commune, Hai Phong City, in northern Vietnam, close to the port of Hai Phong.</p></details>
         <details><summary>Is Huan Mao International a factory or a trading company?</summary><p>Huan Mao International is a manufacturer, not a trading company, with its own factory in Ke Sat Commune, Hai Phong City, Vietnam. Our team of about 100 people cuts, edge-bands, drills and packs melamine-faced particleboard and MDF parts there, mostly on Nanxing Machinery CNC equipment.</p></details>
-        <details><summary>What does Huan Mao International manufacture?</summary><p>Huan Mao International manufactures wood panel furniture from melamine-faced particleboard and MDF at its factory in Hai Phong, Vietnam: classroom cubby storage, mobile storage carts, coat lockers, book displays, storage cabinets, office credenzas, consoles, sliding-door cabinets, electric standing desks, collaborative, training and whiteboard desks, side tables, standing-desk tops, and custom credenzas and bench storage built to customer designs, packed flat with hardware kits.</p></details>
+        <details><summary>What does Huan Mao International manufacture?</summary><p>Huan Mao International manufactures wood panel furniture from melamine-faced particleboard and MDF at its factory in Hai Phong, Vietnam: classroom cubby storage, mobile storage carts, coat lockers, book displays, storage cabinets, tall filing cabinets, side cabinets, office credenzas, consoles, sliding-door cabinets, electric standing desks, collaborative, training and whiteboard desks, side tables, standing-desk tops, and custom credenzas and bench storage built to customer designs, packed flat with hardware kits.</p></details>
         <details><summary>What board materials and finishes do you use?</summary><p>Huan Mao International uses melamine-faced particleboard and MDF from 9 to 18 mm thick at its factory in Hai Phong, Vietnam, with two-side melamine faces in white, solid colours, maple and oak woodgrains, colour-matched PVC edge banding, and cam locks, dowels, insert nuts and shelf pins for assembly.</p></details>
         <details><summary>Do you offer OEM and ODM?</summary><p>Yes. Huan Mao International is an OEM and ODM manufacturer of wood panel furniture in Hai Phong, Vietnam. Most of our work is OEM, built to the customer's drawings and bill of materials. We also propose our own designs (ODM) for customers who want a ready-developed product range.</p></details>
         <details><summary>Which markets do you supply?</summary><p>Huan Mao International's main market is the United States, where it supplies established furniture brands in the education and office furniture markets. Products are packed flat as ready-to-assemble (RTA) kits and shipped in containers from Hai Phong, Vietnam.</p></details>
@@ -599,7 +665,7 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
           <label for="f-email"><span>Work email <span class="req" aria-hidden="true">*</span></span><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email"><span class="ferr" id="e-email" hidden data-empty="Please enter your work email so we can reply." data-bad="Please check the email address, for example name@company.com."></span></label>
           <label for="f-type">Project type<select id="f-type" name="type"><option>OEM – build to my design</option><option>ODM – show me your designs</option><option>Not sure yet</option></select></label>
         </div>
-        <label for="f-msg">Products and quantities<textarea id="f-msg" name="message" placeholder="e.g. 3 SKUs of classroom cubby storage, about 2,000 sets per year"></textarea></label>
+        <label for="f-msg">Products and quantities<textarea id="f-msg" name="message" data-prefill="I am interested in: " placeholder="e.g. 3 SKUs of classroom cubby storage, about 2,000 sets per year"></textarea></label>
         <button class="btn" type="submit">Request a quote</button>
         <p class="formmsg" id="formmsg" aria-live="polite" data-sending="Sending your request…" data-ok="Thank you. Your request has reached sales@huanmao.co and we will reply within one business day." data-missing="Please fill in the fields marked in red." data-err="Sending failed. Please try again or email us at sales@huanmao.co.">Your request goes straight to sales@huanmao.co.</p>
       </form>
@@ -652,6 +718,9 @@ footer{background:#151A21;color:rgba(255,255,255,.72);padding-block:44px;font-si
       .then(function(){clearTimeout(tm);b.disabled=false;});
   });
 })();
+(function(){var id=new URLSearchParams(location.search).get('product'),n={"filing-cabinet-double-door":"Double-door filing cabinet with open shelves","filing-cabinet-drawers":"Filing cabinet with three drawers","filing-cabinet-mid-doors":"Filing cabinet with centre cupboards","filing-cabinet-base-doors":"Filing cabinet with base cupboards","side-cabinet-low":"Low side cabinet with two drawers","side-cabinet-narrow":"Narrow side cabinet with display shelves","side-table":"Side tables","console":"Consoles & sideboards","office-credenza":"Office credenzas","sliding-door-cabinet":"Sliding-door cabinets","modular-sliding-door-cabinet":"Modular sliding-door cabinets","custom-credenza":"Custom credenzas & bench storage","standing-desk":"Electric standing desks","standing-desk-drawer":"Standing desk with drawer","tilting-whiteboard-desk":"Tilting whiteboard desks","collaborative-desk":"Mobile collaborative & training desks","modular-whiteboard-desk":"Modular whiteboard desks"},m=document.getElementById('f-msg');if(id&&Object.prototype.hasOwnProperty.call(n,id)&&!m.value)m.value=m.dataset.prefill+n[id]+'\n';})();
+/* close the mobile menu after a link is chosen, on Escape, or on a tap outside */
+(function(){var d=document.querySelector('.mnav');d.querySelector('nav').addEventListener('click',function(e){if(e.target.closest('a'))d.open=false;});addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus();}});document.addEventListener('click',function(e){if(!d.contains(e.target))d.open=false;});})();
 (function(){document.querySelectorAll('img').forEach(function(i){i.addEventListener('error',function(){if(i.dataset.retry)return;i.dataset.retry=1;var u=i.getAttribute('src');setTimeout(function(){i.src=u+(u.indexOf('?')<0?'?':'&')+'r='+Date.now();},800);});});})();
 </script>
 

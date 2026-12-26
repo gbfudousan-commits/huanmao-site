@@ -1,6 +1,6 @@
 # Huan Mao International Company Limited (環貿國際有限公司)
 
-> ISO 9001 and ISO 14001 certified OEM/ODM manufacturer of melamine particleboard and MDF furniture in Hai Phong, Vietnam. Supplies U.S. furniture brands with classroom storage, office credenzas, consoles, sliding-door cabinets, electric standing desks, collaborative, training and whiteboard desks, side tables and ready-to-assemble (RTA) furniture.
+> ISO 9001 and ISO 14001 certified OEM/ODM manufacturer of melamine particleboard and MDF furniture in Hai Phong, Vietnam. Supplies U.S. furniture brands with classroom storage, tall filing cabinets, side cabinets, office credenzas, consoles, sliding-door cabinets, electric standing desks, collaborative, training and whiteboard desks, side tables and ready-to-assemble (RTA) furniture.
 
 - Established: 2024, Taiwanese management, about 100 employees
 - Annual sales: about US$10 million
@@ -13,3 +13,7 @@
 - [中文](https://huanmao.co/zh/)
 - [日本語](https://huanmao.co/ja/)
 - [Tiếng Việt](https://huanmao.co/vi/)
+- [Product catalogue](https://huanmao.co/products/)
+- [產品目錄](https://huanmao.co/zh/products/)
+- [製品一覧](https://huanmao.co/ja/products/)
+- [Danh mục sản phẩm](https://huanmao.co/vi/products/)

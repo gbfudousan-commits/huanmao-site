@@ -5,7 +5,10 @@ furniture factory in Hai Phong, Vietnam. Served by GitHub Pages from `main` (roo
 Live at https://huanmao.co (public since 2026-11-30). Owner: Channing (prefers Traditional Chinese).
 
 ## How the site is built
-- Edit **only** `_src/template.html` (English master) and `_src/i18n.py` (en / zh-Hant / ja / vi table).
+- Edit **only** the files in `_src/`: `template.html` (English master), `i18n.py` (en / zh-Hant / ja / vi table) and the product files below.
+- Products live in `_src/products.py` (categories, names, descriptions, colours, sizes, all four languages). It feeds the
+  header product menu, the home category tiles and the products page (`/products/`, `/zh/products/`, …; shell in
+  `_src/products.html`). To add a product, add an entry there and photos as `img/p/<id>-<colour>-<n>.jpg`.
 - Then run `python3 _src/build.py`. It writes `index.html`, `zh/`, `ja/`, `vi/`, `robots.txt`,
   `sitemap.xml`, `llms.txt`, and exits non-zero if any i18n string no longer matches the template
   or an image is missing. Never hand-edit the generated HTML files.
@@ -22,7 +25,7 @@ ISO 14001 · FSC board only via FSC-certified suppliers (no own FSC CoC) · form
 email sales@huanmao.co · tax code 0801449372. Never publish bank accounts.
 Products (owner, 2026-11-26, from the exhibition catalogue): besides classroom/office storage, we sell electric standing desks,
 standing desk with drawer, tilting whiteboard desks, mobile collaborative/training desks, modular whiteboard desks, sliding-door
-cabinets, side tables and custom credenzas/benches. Their images are product renderings (labelled so). Never show the
+cabinets, side tables and custom credenzas/benches; since 2026-12-26 also four tall filing cabinets and two side cabinets (owner's PDFs). Their images are product renderings (labelled so). Never show the
 catalogue company name, logo or TP-TZ model codes.
 Do not invent capacities, MOQ, lead times, certifications, machine counts or customer names.
 Red dashed `.note` boxes mark items waiting for the owner; leave them until he answers.
