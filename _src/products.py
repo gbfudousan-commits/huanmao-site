@@ -46,7 +46,7 @@ UI = {
           '瀏覽環貿國際的文件高櫃、邊櫃、辦公邊櫃、推拉門櫃、電動升降桌、白板桌與教室收納家具。環貿國際是位於越南海防的 OEM/ODM 家具製造商。',
           '環貿国際の書庫、サイドキャビネット、引き戸キャビネット、電動昇降デスク、ホワイトボードデスク、教室用収納をご覧いただけます。ベトナム・ハイフォンのOEM/ODM家具メーカーです。',
           'Xem tủ hồ sơ, tủ cạnh, tủ văn phòng, tủ cửa lùa, bàn nâng hạ điện, bàn bảng trắng và tủ kệ lớp học của Huan Mao International, nhà sản xuất nội thất OEM/ODM tại Hải Phòng, Việt Nam.'),
- 'h1': ('Find office and classroom furniture by category', '依類別尋找辦公與教室家具', 'カテゴリーからオフィス・教室用家具を探す', 'Tìm nội thất văn phòng và lớp học theo nhóm'),
+ 'h1': ('Find office and classroom furniture made in Vietnam, by category', '依類別尋找越南製造的辦公與教室家具', 'ベトナム製のオフィス・教室用家具をカテゴリーから探す', 'Tìm nội thất văn phòng và lớp học sản xuất tại Việt Nam theo nhóm'),
  'lede': ('Choose a category or search by name, colour or feature. We are an OEM/ODM factory, so we also build to your own drawings.',
           '選擇產品類別，或用名稱、顏色、功能搜尋。我們是 OEM/ODM 工廠，也可以依您的圖面生產。',
           'カテゴリーを選ぶか、名称・色・機能で検索してください。OEM/ODM工場として、お客様の図面どおりの製作も承ります。',
