@@ -250,6 +250,8 @@ class Catalogue:
         graph = [
             {'@type': 'CollectionPage', '@id': url, 'url': url, 'name': un(self.ui('title')), 'description': self.ui('desc'), 'inLanguage': hl,
              'publisher': {'@id': 'https://huanmao.co/#organization'},
+             'isPartOf': {'@type': 'WebSite', '@id': 'https://huanmao.co/#website', 'name': 'Huan Mao International', 'url': 'https://huanmao.co/'},
+             'about': {'@id': 'https://huanmao.co/#organization'},
              'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(self.items), 'itemListElement': [
                  {'@type': 'ListItem', 'position': n, 'name': un(d['name']), 'url': f'{url}#{d["id"]}', 'image': 'https://huanmao.co/' + d['img']}
                  for n, d in enumerate(self.items, 1)]}},
